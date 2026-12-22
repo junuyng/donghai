@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>동하이건설 | 건물 보수·시설물 시공</title>
+<meta name="description" content="계단·난간, 데크, 대리석, 아스콘, 볼라드, 펜스, 자바라, 덕트 시공. 전국 출장, 010-2074-6138">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="동하이건설">
+<meta property="og:title" content="동하이건설 | 건물 보수·시설물 시공">
+<meta property="og:description" content="계단·난간, 데크, 대리석, 아스콘, 볼라드, 펜스, 자바라, 덕트 시공. 전국 출장, 010-2074-6138">
+<meta property="og:url" content="https://junuyng.github.io/donghai/">
+<meta property="og:image" content="https://junuyng.github.io/donghai/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/NotoSansKR-700.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Jost-latin-v20.woff2" as="font" type="font/woff2" crossorigin>
+<script>matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:Kr;src:url(fonts/NotoSansKR-350.subset.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:Kr;src:url(fonts/NotoSansKR-500.subset.woff2) format('woff2');font-weight:500 600;font-display:swap}
+@font-face{font-family:Kr;src:url(fonts/NotoSansKR-700.subset.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:En;src:url(fonts/Jost-latin-v20.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
+@property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
+/* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 같은 깊이로 맞춘 것: --dark 남색 판 · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
+   글꼴 둘: 한글 Kr(본고딕 350 · 500 · 700), 영문 · 숫자 En(Jost). En은 로마자 · 숫자에만 걸려(unicode-range) 한글 사이의 숫자도 저절로 영문 글꼴이 된다. 크기는 --h1 · --h2 · --h3 · --b 넷 */
+:root{color-scheme:light;--ink:#151b27;--dark:#1a2f52;--pt:#a6531a;--pl:#c8671f;--pf:#b65b1d;--pc:#fff;--pt2:#f1ae78;--sub:#4d535d;--line:#e1e4e9;--pale:#f4f5f7;--foot:#aab5c6;
+--g:clamp(20px,4.72vw,96px);--w:1400px;--top:84px;--gap:clamp(84px,9.4vw,164px);--ease:cubic-bezier(.2,.7,.2,1);
+--h1:clamp(46px,6.3vw,120px);--h2:clamp(29px,3.1vw,52px);--h3:clamp(21px,1.75vw,29px);--b:clamp(16.5px,1.18vw,19px)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#fff;color:var(--sub);font:400 var(--b)/1.75 En,Kr,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+p{text-wrap:pretty}
+img{display:block;width:100%;height:auto;object-fit:cover;background:#e3e6ea}
+picture{display:contents}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1,h2,h3,b,strong,dt,summary{color:var(--ink);font-weight:500}
+h2,h3,.logo{font-weight:700;letter-spacing:-.045em}
+h2{font-size:var(--h2);line-height:1.32;text-wrap:balance}
+h3{font-size:var(--h3);line-height:1.42}
+.en{font-weight:400;letter-spacing:0}
+h2 .en{margin-left:.3em;color:var(--pl);font-size:1.03em;letter-spacing:-.015em}
+svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--pt);outline-offset:3px}
+.in{width:100%;max-width:calc(var(--w) + var(--g)*2);margin-inline:auto;padding-inline:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:8px 36px;background:var(--pf);color:var(--pc);font-weight:500;white-space:nowrap;transition:background .3s}
+.more{display:inline-flex;align-items:center;gap:4px;padding:8px 0;color:var(--ink);font-weight:500;line-height:1.5;white-space:nowrap;transition:color .3s}
+.more svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.more:hover,.case:hover .more{color:var(--pt)}
+.more:hover svg,.case:hover .more svg{transform:translateX(5px)}
+.at{color:var(--pt);font-weight:500}
+.chip{display:inline-block;padding:6px 13px;background:var(--dark);color:#fff;font-size:14.5px;font-weight:500;line-height:1.4;white-space:nowrap}
+.chip.o{background:var(--pf);color:var(--pc)}
+.hd{text-align:center;margin-bottom:clamp(34px,4vw,66px)}
+.hd p{margin-top:14px;color:var(--ink);font-size:clamp(16.5px,1.32vw,21px)}
+.num{color:var(--ink);font-weight:400;letter-spacing:0;white-space:nowrap}
+
+/* 스크롤에 맞춰 떠오르기: c.js가 html에 js를 붙였을 때만 숨겨 둔다 */
+.js .rv{opacity:0;translate:0 32px;transition:opacity 1s var(--ease),translate 1s var(--ease)}
+.js .rv.on{opacity:1;translate:none}
+
+/* 머리: 늘 희다 */
+.top{position:fixed;inset:0 0 auto;z-index:20;height:var(--top);background:#fff;color:var(--ink);transition:box-shadow .3s}
+.solid .top{box-shadow:0 1px 0 var(--line)}
+.top>.in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:32px;height:100%}
+.top nav{display:flex;align-items:center;gap:clamp(22px,3.1vw,56px);white-space:nowrap}
+.top nav+.logo+nav{justify-content:flex-end}
+.top nav a{padding:12px 0;font-size:clamp(16.5px,1.22vw,19px);font-weight:500;transition:color .3s}
+.top>.in>nav a:hover,.top>.in>nav a[aria-current]{color:var(--pt)}
+.top nav .num{font-size:clamp(19px,1.48vw,23px)}
+.logo{color:var(--ink);font-size:clamp(26px,2.25vw,35px);line-height:1.3;white-space:nowrap}
+.menu{display:none}
+
+/* 첫 화면: 밝은 현장 사진 한 장 위에 영문 한 줄 */
+main{padding-top:var(--top)}
+.hero{position:relative;overflow:hidden;height:calc(100vh - var(--top));height:calc(100svh - var(--top));min-height:520px;max-height:1300px;background:#7f9dc0;color:#fff;touch-action:pan-y}
+.s{position:absolute;inset:0;z-index:0;opacity:0;visibility:hidden;transition:opacity 1.4s,visibility 0s 1.4s}
+.s.was{z-index:1;opacity:1;visibility:visible;transition:none}
+.s.on{z-index:2;opacity:1;visibility:visible;transition:opacity 1.4s}
+.s img,.pin img{position:absolute;inset:0;height:100%}
+.hero .s img{object-position:50% 14%}
+.hero .s.on img,.hero .s.was img,#field .s.on img,#field .s.was img{animation:drift 9s linear both}
+.hero.held .s img{animation-play-state:paused}
+@keyframes drift{from{scale:1.06}to{scale:1}}
+.hero .s::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(14 38 72/var(--a,.24)),rgb(14 38 72/var(--a,.2)) 36%,rgb(14 38 72/0) 58%,rgb(12 20 34/0) var(--d0,76%),rgb(12 20 34/.5) var(--d1,97%))}
+.hero .s:first-child{--a:.18}
+.say{position:absolute;z-index:3;inset:16.5% 0 auto;padding-inline:var(--g);text-align:center;pointer-events:none}
+.say span{display:block;color:#fff}
+.say .en{text-transform:uppercase;font-size:var(--h1);font-weight:500;line-height:1.1;letter-spacing:.005em;animation:rise 1.2s var(--ease) .15s backwards}
+.say .ko{margin-top:.55em;font-size:clamp(18px,1.88vw,34px);font-weight:500;line-height:1.5;letter-spacing:-.035em;animation:rise 1.2s var(--ease) .35s backwards}
+@keyframes rise{from{opacity:0;translate:0 26px}}
+@keyframes fade{from{opacity:0}}
+.cap,.bar{position:absolute;z-index:1;inset:auto 0 clamp(18px,3vh,34px)}
+.cap{height:44px;line-height:44px;font-weight:500;text-shadow:0 0 14px rgb(12 20 34/.55)}
+.cap .en{margin-right:12px}
+.bar{z-index:3;display:flex;align-items:center;justify-content:flex-end;gap:8px;pointer-events:none}
+.bar button{position:relative;width:58px;height:44px;pointer-events:auto}
+.bar button:not(.pause)::before,.bar i{content:"";position:absolute;inset:21px 0 auto;height:2px;background:rgb(255 255 255/.5);transition:background .3s}
+.bar button:hover::before{background:#fff}
+.bar i{background:#fff;scale:0 1;transform-origin:0 50%}
+.bar [aria-current] i{animation:fill 6s linear forwards}
+.held .bar [aria-current] i{animation:none;scale:1 1}
+@keyframes fill{to{scale:1 1}}
+.bar .pause{display:grid;place-items:center;width:44px;margin-right:-12px;color:#fff}
+.i-play{fill:currentColor}
+.i-play,.held .i-hold{display:none}
+.held .i-play{display:block}
+
+/* 주요 시공 사례: 큰 사진에 흰 글 상자가 걸치고, 모서리에 시공 전 사진 */
+#cases{padding-top:var(--gap)}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:clamp(46px,5vw,86px) clamp(28px,3.6vw,60px)}
+.case{position:relative}
+.ph{overflow:hidden;aspect-ratio:17/11}
+.ph img{height:100%;transition:scale 1.4s var(--ease)}
+.case figure{position:absolute;right:0;top:0;width:31%;border:solid #fff;border-width:0 0 8px 8px}
+.case figure img{aspect-ratio:4/3}
+.case .chip{position:absolute;left:0;top:0}
+.case .tx{position:relative;margin:clamp(-74px,-4.4vw,-42px) 0 0 clamp(20px,3.3vw,56px);padding:clamp(24px,2.2vw,38px) clamp(22px,2.5vw,44px) clamp(22px,2vw,34px);background:#fff;box-shadow:0 14px 38px rgb(22 34 56/.1)}
+.case h3{margin:2px 0 8px;font-size:clamp(22px,2vw,33px);line-height:1.36}
+.case .more{margin-top:12px}
+.case .more::after{content:"";position:absolute;inset:0;z-index:1}
+.place{display:flex;flex-wrap:wrap;justify-content:center;margin-top:clamp(44px,5vw,84px)}
+.place a{padding:8px clamp(20px,2.8vw,48px);color:var(--ink);font-size:clamp(17px,1.32vw,21px)}
+.place a+a{border-left:1px solid var(--line)}
+
+/* 시공 분야: 세로 사진 여덟, 올리면 넓어진다. 이름은 사진 밑 흰 바탕에 */
+#work{padding-top:var(--gap)}
+.fan{--h:clamp(380px,36vw,640px);display:flex;gap:clamp(6px,.7vw,12px)}
+.fan li{flex:1;transition:flex .8s var(--ease)}
+.fan a{display:block}
+.im{display:block;position:relative;height:var(--h);overflow:hidden}
+.fan img{position:absolute;left:50%;top:0;height:100%;width:max(100%,calc(var(--h)*.6667));max-width:none;translate:calc(var(--x)*-1);transition:translate .8s var(--ease)}
+.nm{display:block;padding-top:18px;overflow:hidden}
+.nm b{display:block;white-space:nowrap;font-size:clamp(17px,1.36vw,22px);line-height:1.5;transition:color .3s}
+.nm .en{display:block;white-space:nowrap;color:var(--pt);font-size:clamp(15px,1.1vw,17.5px);line-height:1.5}
+.nm .en+span{display:block;margin-top:4px;line-height:1.6}
+@media (hover:hover) and (min-width:1121px){
+ .nm .en+span{opacity:0;white-space:nowrap;transition:opacity .4s}
+ .fan li:hover,.fan li:focus-within{flex:2.3}
+ .fan li:hover img,.fan li:focus-within img{translate:-50%}
+ .fan li:hover .en+span,.fan li:focus-within .en+span{opacity:1}
+ .fan li:hover b{color:var(--pt)}
+}
+.etc{margin-top:clamp(12px,1.4vw,22px);padding-top:22px}
+.etc b{margin-right:18px}
+
+/* 시공 전후: 머리 밑을 꽉 채운 계단이 스크롤에 따라 바뀐다 */
+#before{padding-top:var(--gap)}
+.wipe{height:230vh;height:230svh}
+.pin{--x:100%;position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100svh - var(--top));max-height:1400px;overflow:hidden}
+html:not(.js) .wipe{height:auto}
+html:not(.js) .pin{--x:50%;position:relative;top:0}
+.aft img{clip-path:inset(0 0 0 var(--x))}
+.pin i{font-style:normal;position:absolute;z-index:2;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.pin i::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M27 23l-9 9 9 9M37 23l9 9-9 9' fill='none' stroke='%23151b27' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.pin .chip{position:absolute;top:24px;right:16px;padding:9px 18px;font-size:17px}
+.pin .chip.o{right:auto;left:16px}
+.pin input{position:absolute;inset:0;z-index:4;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.pin:has(input:focus-visible)::before{content:"";position:absolute;inset:0;z-index:5;border:4px solid var(--pt);pointer-events:none}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,4vw,64px) clamp(28px,3.6vw,60px);padding-top:clamp(28px,3.6vw,60px)}
+.pairs button{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3px;width:100%;overflow:hidden}
+.pairs img{aspect-ratio:.86;transition:scale 1.2s var(--ease)}
+.pairs .chip{position:absolute;left:0;top:0}
+.pairs .chip.o{left:calc(50% + 1.5px)}
+.pairs svg{position:absolute;right:14px;bottom:14px;width:46px;height:46px;padding:12px;border-radius:50%;background:#fff;color:var(--ink);transition:background .3s,color .3s}
+.pairs figcaption{padding-top:16px;color:var(--ink);font-size:clamp(18px,1.4vw,22px);font-weight:500;line-height:1.5}
+
+/* 난간 세우는 순서: 옅은 바탕에 사진이 옆으로 이어진다 */
+#steps{display:grid;grid-template-columns:minmax(0,33fr) minmax(0,67fr);align-items:center;gap:clamp(36px,5vw,92px);margin-top:var(--gap);padding-block:clamp(72px,7.4vw,128px);padding-left:max(var(--g),calc((100vw - var(--w))/2));background:var(--pale);overflow:hidden}
+#steps h2 .en,.side h2 .en,.two h2 .en,#blog h2 .en{display:block;margin:0}
+#steps h2+p{margin-top:20px}
+#steps dl{margin:28px 0 26px;border-top:1px solid var(--ink)}
+#steps dl div{display:grid;grid-template-columns:clamp(92px,8vw,128px) 1fr;padding:12px 0;border-bottom:1px solid #d9dde3}
+.reel ol{display:flex;gap:clamp(12px,1.4vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-right:var(--g)}
+.reel ol::-webkit-scrollbar{display:none}
+.reel li{flex:0 0 clamp(260px,27vw,470px);scroll-snap-align:start}
+.reel img{aspect-ratio:4/5}
+.reel p{display:flex;gap:12px;padding-top:16px;color:var(--ink);font-size:clamp(17px,1.28vw,21px);font-weight:500;line-height:1.5}
+.reel .en{color:var(--pt)}
+.reel .ctl{display:flex;align-items:center;gap:10px;margin:26px var(--g) 0 0}
+.ctl button{display:grid;place-items:center;width:52px;height:52px;border:1px solid #b9c1cc;border-radius:50%;color:var(--ink);transition:background .3s,color .3s,opacity .3s}
+.ctl button:disabled{opacity:.35;pointer-events:none}
+.ctl i{position:relative;flex:1;height:2px;margin-left:10px;background:#d3d9e1}
+.ctl i::after{content:"";position:absolute;inset:0;background:var(--pl);transform-origin:0 50%;scale:var(--p,.143) 1;transition:scale .4s var(--ease)}
+
+/* 마감 전에 찍어 둔 속 */
+#inside{padding-top:var(--gap)}
+.tabs{display:flex;justify-content:center;gap:clamp(18px,3.2vw,56px);margin-bottom:clamp(30px,3.4vw,56px);border-bottom:1px solid var(--line)}
+.tabs button{position:relative;flex:none;padding:12px 2px 16px;font-size:clamp(17px,1.3vw,21px);font-weight:500;white-space:nowrap;transition:color .3s}
+.tabs button::after{content:"";position:absolute;inset:auto 0 -1px;height:3px;background:var(--pl);scale:0 1;transition:scale .4s var(--ease)}
+.tabs button:hover,.tabs [aria-selected=true]{color:var(--ink)}
+.tabs [aria-selected=true]::after{scale:1 1}
+.pane{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:1fr auto}
+.pane>img{grid-area:1/1/3/9;aspect-ratio:1.5;height:100%;animation:show 1s var(--ease)}
+@keyframes show{from{opacity:0;scale:1.02}}
+.pane .tx{grid-area:1/9/2/13;align-self:center;padding:0 0 30px clamp(28px,4vw,68px)}
+.pane h3{margin:4px 0 12px}
+.pane .more{margin-top:14px}
+.duo{grid-area:2/8/3/13;display:grid;grid-template-columns:1fr 1fr;gap:10px;align-self:end;margin-bottom:clamp(-60px,-3.2vw,-28px);padding:10px 0 0 10px;background:#fff;position:relative;z-index:1}
+.duo figure{position:relative}
+.duo img{aspect-ratio:4/3}
+.duo .chip{position:absolute;left:0;top:0}
+.pane:not([hidden]){margin-bottom:clamp(28px,3.2vw,60px)}
+
+/* 현장 작업: 고르면 사진이 바뀐다 */
+#field{padding-top:var(--gap)}
+.box{display:grid;grid-template-columns:61fr 39fr;min-height:clamp(460px,43vw,720px);background:var(--dark);color:#c3ccda}
+.stage{position:relative;overflow:hidden}
+.stage img{object-position:var(--at,50%) 50%}
+.side{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,4vw,68px) clamp(28px,4vw,68px)}
+.side h2{color:#fff}
+.side h2 .en{color:var(--pt2)}
+.side h2+p{margin-top:14px}
+.picks{margin-top:clamp(22px,2.4vw,40px);border-top:1px solid rgb(255 255 255/.22)}
+.picks button{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:16px;width:100%;padding:15px 0;border-bottom:1px solid rgb(255 255 255/.22);text-align:left;transition:color .3s,padding .45s var(--ease)}
+.picks b{color:inherit;font-size:clamp(19px,1.5vw,25px);line-height:1.4}
+.picks button::before{content:"";position:absolute;left:0;top:50%;width:0;height:2px;background:var(--pt2);transition:width .45s var(--ease)}
+.picks button:hover,.picks [aria-current]{color:#fff}
+.picks [aria-current]{padding-left:44px}
+.picks [aria-current]::before{width:28px}
+
+/* 블로그 */
+#blog{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(36px,5.4vw,96px);padding-top:var(--gap)}
+#blog img{aspect-ratio:1.18;object-position:50% 40%}
+#blog h2+p{margin-top:14px}
+#blog ul{margin:26px 0 34px;border-top:1px solid var(--ink)}
+#blog li a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;border-bottom:1px solid var(--line);transition:color .3s}
+#blog li b{padding:10px 0;color:inherit;line-height:1.45}
+#blog li a{color:var(--ink)}
+#blog li a:hover{color:var(--pt)}
+#blog time{color:var(--pt);font-size:17px}
+
+/* 사진 견적 */
+#photo{margin-top:var(--gap);padding-block:clamp(76px,8vw,140px) clamp(56px,5.6vw,96px);background:var(--pale)}
+#photo ol{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,34px)}
+#photo li{display:flex;flex-direction:column;padding-bottom:30px;background:#fff}
+#photo li>*{padding-inline:clamp(18px,1.9vw,34px)}
+#photo li>img{padding:0;aspect-ratio:1.18;margin-bottom:24px}
+#photo li>b{font-size:clamp(19px,1.5vw,24px);line-height:1.55}
+#photo li>b .en{margin-right:12px;color:var(--pt)}
+.sms{display:flex;flex-direction:column;justify-content:center;aspect-ratio:1.18;margin-bottom:24px;background:var(--dark);color:#fff;line-height:1.8}
+.sms span{margin-bottom:10px;color:var(--pt2);font-weight:500}
+.call{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 40px;margin-top:clamp(34px,3.6vw,60px)}
+.call .num{font-size:clamp(34px,4.7vw,78px);line-height:1.2;transition:color .3s}
+.call .num:hover{color:var(--pt)}
+.call .btn{min-height:70px;padding-inline:clamp(28px,3.4vw,58px)}
+
+/* 출장 지역, 질문 */
+.two{display:grid;grid-template-columns:minmax(0,33fr) minmax(0,67fr);gap:clamp(24px,4vw,72px);align-items:start;padding-top:var(--gap)}
+#faq{padding-bottom:var(--gap)}
+#area dl,.qa{border-top:1px solid var(--ink)}
+#area dl div{display:grid;grid-template-columns:clamp(84px,9vw,150px) 1fr;align-items:baseline;padding:19px 0;border-bottom:1px solid var(--line)}
+#area dt{font-size:clamp(18px,1.36vw,21px)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:78px;padding:14px 0;font-size:clamp(17px,1.32vw,21px);line-height:1.5;text-wrap:balance;cursor:pointer;list-style:none;transition:color .3s}
+.qa summary::-webkit-details-marker,.menu summary::-webkit-details-marker{display:none}
+.qa summary:hover,.qa [open] summary{color:var(--pt)}
+.qa summary svg{width:24px;height:24px;transition:rotate .35s var(--ease)}
+.qa [open] summary svg{rotate:45deg}
+.qa p{max-width:860px;padding-bottom:30px}
+
+/* 맨 아래 */
+.foot{background:var(--dark);color:var(--foot)}
+.foot .in{display:grid;grid-template-columns:auto auto 1fr;gap:0 clamp(30px,6vw,110px);align-items:start;padding-block:clamp(44px,4.4vw,72px) 48px}
+.foot strong{display:block;color:#fff;font-size:27px;font-weight:700;line-height:1.45;letter-spacing:-.045em}
+.foot .num{color:#fff;font-size:30px;line-height:1.35}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 26px;padding-top:4px;color:#fff}
+.foot nav a{padding:5px 0}
+.foot a:hover{color:var(--pt2)}
+.foot .in>p{grid-column:1/-1;margin-top:30px;padding-top:24px;border-top:1px solid rgb(255 255 255/.16)}
+
+/* 옆에 붙은 사진 견적 · 맨 위로 */
+.dock{position:fixed;z-index:15;right:0;top:calc(var(--top) + 92px)}
+.dock a{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:500;transition:background .3s}
+.dock .t{display:none}
+.dock .m{flex-direction:column;gap:12px;width:min(58px,var(--g));padding:20px 0 18px;background:var(--pf);color:var(--pc);font-size:17px;line-height:1}
+.dock .m span{writing-mode:vertical-rl;letter-spacing:.06em}
+.dock svg{width:28px;height:28px;stroke-width:2.5}
+.up{position:fixed;z-index:15;right:max(3px,calc((var(--g) - 48px)/2));bottom:24px;display:grid;place-items:center;width:48px;height:48px;border:1px solid rgb(255 255 255/.4);border-radius:50%;background:var(--dark);color:#fff;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s,background .3s}
+.past .up{opacity:1;visibility:visible}
+
+/* 뜨는 창 */
+dialog{margin:auto;border:0;background:#fff;color:var(--ink);overflow:hidden}
+dialog::backdrop{background:rgb(12 20 34/.84)}
+#qr{width:min(340px,calc(100vw - 40px));text-align:center}
+#qr svg{display:block;width:100%;height:auto;padding:12px 12px 0;stroke:none}
+#qr p{padding:0 20px 22px;font-weight:500;line-height:1.5}
+#qr button{width:100%;min-height:58px;background:var(--dark);color:#fff;font-weight:500}
+#qr button:focus-visible{outline-offset:-6px}
+#zoom{width:min(1180px,calc(100vw - 32px));max-height:calc(100dvh - 32px)}
+#zoom[open]{display:flex;flex-direction:column}
+.zh,.zf{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 14px 24px}
+.zh button{display:grid;place-items:center;width:46px;height:46px}
+.zh h3{font-size:22px}
+.zb{display:grid;grid-template-columns:1fr 1fr;gap:3px;min-height:0;flex:1}
+.zb figure{position:relative;min-height:0}
+.zb img{height:min(720px,calc(100dvh - 180px))}
+.zb .chip{position:absolute;left:0;top:0}
+.zf{justify-content:center;gap:24px;padding:12px}
+.zf button{display:flex;align-items:center;gap:4px;min-height:46px;padding:0 12px;font-weight:500}
+
+/* 올렸을 때 바뀌는 것은 마우스가 있는 기기에서만(손가락은 누른 뒤에도 색이 남는다) */
+@media (hover:hover){
+ .btn:hover{background:var(--dark);color:#fff}
+ .ctl button:hover{background:var(--ink);color:#fff}
+ .pairs button:hover svg{background:var(--pf);color:var(--pc)}
+ .dock .m:hover{background:var(--dark);color:#fff}
+ .up:hover{background:var(--pf);color:var(--pc)}
+ .pairs button:hover img{scale:1.03}
+ .case:hover .ph img{scale:1.04}
+}
+@media (max-width:1120px){
+ :root{--g:clamp(20px,4.6vw,52px);--top:72px}
+ .top>.in>nav{display:none}
+ .top>.in{grid-template-columns:1fr auto;gap:12px}
+ .menu{display:block}
+ .menu summary{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;list-style:none;cursor:pointer}
+ .menu summary svg{width:30px;height:30px}
+ .menu .i-x,.menu[open] .i-bars{display:none}
+ .menu[open] .i-x{display:block}
+ .open{overflow:hidden}
+ .menu nav{position:fixed;inset:0;z-index:-1;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;padding:90px var(--g) 100px;background:#fff;overflow:auto;animation:fade .3s}
+ .menu nav a{padding:10px 0;font-size:clamp(25px,6.4vw,33px);font-weight:700;line-height:1.4;letter-spacing:-.045em}
+ .menu nav .num{margin-top:20px;color:var(--pt);font-size:clamp(28px,7.4vw,38px);font-weight:400;letter-spacing:0}
+ .solid .top:has(.menu[open]){box-shadow:none}
+ .fan{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 12px}
+ .im{height:auto;aspect-ratio:.78}
+ .fan img{left:0;width:100%;translate:none}
+ .nm{padding-top:12px}
+ #steps{grid-template-columns:minmax(0,1fr)}
+ #steps .tx{padding-right:var(--g)}
+ .reel li{flex-basis:clamp(240px,36vw,400px)}
+ .foot .in{grid-template-columns:1fr auto;padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+ .foot nav{grid-column:1/-1;justify-content:flex-start;padding-top:22px}
+ .foot nav a{padding:9px 0}
+ .logo{padding-block:8px}
+ .up{display:none}
+ .dock{inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr}
+ .dock a,.dock .m{display:flex;flex-direction:row;justify-content:center;gap:9px;width:auto;min-height:62px;padding:8px 8px calc(8px + env(safe-area-inset-bottom));font-size:17px;line-height:1.4}
+ .dock .t{display:flex;background:var(--dark)}
+ .dock .m span{writing-mode:horizontal-tb;letter-spacing:inherit}
+ .dock svg{width:26px;height:26px}
+ .cap,.bar{bottom:80px}
+}
+@media (min-width:761px) and (max-width:940px){
+ #photo ol{grid-template-columns:1fr 1fr}
+ #photo li:last-child{grid-column:1/-1}
+ .sms{aspect-ratio:auto;padding-block:34px}
+}
+@media (max-width:760px){
+ :root{--top:64px;--gap:84px}
+ h2 .en{display:block;margin-left:0}
+ .hd{margin-bottom:28px}
+ .hd p{margin-top:8px}
+ .logo{font-size:24px}
+ .hero{--d0:66%;--d1:92%}
+ .hero .s img{object-position:50% 0}
+ .say{top:8.5%}
+ .say .en{font-size:clamp(38px,11.7vw,72px)}
+ .say .ko{margin-top:8px;font-size:clamp(18.7px,4.85vw,30px);font-weight:700}
+ .bar button:not(.pause){width:30px}
+ .bar{gap:6px}
+ .cases{grid-template-columns:minmax(0,1fr);gap:40px}
+ .case .tx{margin:-34px 0 0 18px}
+ .case figure{width:34%;border-width:0 0 6px 6px}
+ .chip{padding:5px 10px;font-size:13.5px}
+ .place{margin-top:38px}
+ .place a{padding:8px 14px;font-size:16.5px}
+ .place a:first-child{padding-left:0}
+ .place a:last-child{padding-right:0}
+ .place svg{display:none}
+ .fan{grid-template-columns:1fr 1fr}
+ .im{aspect-ratio:.86}
+ .etc b{display:block}
+ .wipe{height:200vh;height:200svh}
+ .pin .chip{top:14px;right:12px;padding:7px 13px;font-size:15px}
+ .pin .chip.o{left:12px}
+ .pin i::after{width:52px;height:52px;margin:-26px}
+ .pairs{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:28px}
+ .pairs svg{right:10px;bottom:10px;width:40px;height:40px;padding:10px}
+ .pairs figcaption{padding-top:12px}
+ .reel li{flex-basis:76vw}
+ .tabs{justify-content:flex-start;gap:24px;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);overflow-x:auto;scrollbar-width:none}
+ .tabs button{padding:12px 0 15px}
+ .pane{display:block}
+ .pane>img{height:auto;aspect-ratio:4/3}
+ .pane .tx{padding:22px 0 18px}
+ .duo{margin:0;padding:0;gap:8px}
+ .box{display:block;min-height:0;margin-inline:calc(var(--g)*-1)}
+ .stage{height:104vw}
+ .side{padding:34px var(--g) 44px}
+ .picks{display:grid;grid-template-columns:repeat(4,1fr);margin-top:22px;border:0}
+ .picks button,.picks [aria-current]{display:block;padding:14px 0 0;border:0;border-top:2px solid rgb(255 255 255/.26);text-align:center}
+ .picks [aria-current]{border-color:var(--pt2)}
+ .picks button::before,.picks span{display:none}
+ #blog{grid-template-columns:minmax(0,1fr);gap:26px}
+ #blog img{aspect-ratio:1.2}
+ #photo ol{grid-template-columns:minmax(0,1fr);gap:14px}
+ #photo li{padding-bottom:22px}
+ #photo li>img{aspect-ratio:1.5;margin-bottom:18px}
+ .sms{aspect-ratio:auto;padding-block:30px;margin-bottom:18px}
+ .call{display:grid;justify-content:stretch;gap:16px;margin-top:30px}
+ .call .num{font-size:clamp(34px,10.6vw,48px)}
+ .call .btn{min-height:62px}
+ .two{grid-template-columns:minmax(0,1fr);gap:20px}
+ #area dl div{grid-template-columns:62px 1fr;padding:15px 0}
+ .qa summary{min-height:68px}
+ .foot .in{display:block;padding-block:42px calc(98px + env(safe-area-inset-bottom))}
+ .foot .num{display:block;margin-top:12px}
+ .foot nav{gap:0 22px;padding-top:12px}
+ .foot nav a{padding:11px 0}
+ .zb{grid-template-columns:minmax(0,1fr)}
+ .zb img{height:min(calc((100dvh - 180px)/2),88vw)}
+ .zh{padding:8px 8px 8px 18px}
+ .zh h3{font-size:19px}
+}
+@media (max-width:350px){.cap{font-size:15px}.cap .en{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{transition:none!important;animation:none!important}.wipe{height:auto}.pin{--x:50%;position:relative;top:0}}
+</style>
+</head>
+<body id="top">
+<svg hidden>
+<symbol id="i-chev" viewBox="0 0 20 20"><path d="M7.5 4.5L13 10l-5.5 5.5"/></symbol>
+<symbol id="i-plus" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol>
+<symbol id="i-prev" viewBox="0 0 20 20"><path d="M12.5 4.5L7 10l5.5 5.5"/></symbol>
+<symbol id="i-hold" viewBox="0 0 20 20"><path d="M7.4 5v10M12.6 5v10"/></symbol>
+<symbol id="i-play" viewBox="0 0 20 20"><path d="M7 4.8l8.2 5.2L7 15.2z"/></symbol>
+<symbol id="i-up" viewBox="0 0 20 20"><path d="M10 16.2V4.2M4.8 9.2L10 4l5.2 5.2"/></symbol>
+<symbol id="i-x" viewBox="0 0 20 20"><path d="M4.5 4.5l11 11M15.5 4.5l-11 11"/></symbol>
+<symbol id="i-bars" viewBox="0 0 28 28"><path d="M4 7.5h20M4 14h20M4 20.5h20"/></symbol>
+<symbol id="i-tel" viewBox="0 0 40 40"><path d="M12.6 6.5l4.2 6.8-3.3 3.6c1.7 4.1 5.5 7.9 9.6 9.6l3.6-3.3 6.8 4.2V31c0 1.6-1.4 2.8-3 2.6C18.2 32.2 7.8 21.8 6.4 9.5c-.2-1.6 1-3 2.6-3z"/><path class="o" d="M23.4 6.6c5.5.6 9.4 4.5 10 10M23.2 12.2c2.6.5 4.1 2 4.6 4.6"/></symbol>
+<symbol id="i-pic" viewBox="0 0 40 40"><path d="M5.5 7.5h29v21H20l-7 5.6v-5.6H5.5z"/><path class="o" d="M10.5 23.8l6.3-7.4 4.6 5.2 3.1-3.3 5 5.5"/><circle class="o" cx="26.4" cy="13.2" r="1.9"/></symbol>
+</svg>
+
+<header class="top"><div class="in">
+ <nav aria-label="시공 메뉴"><a href="#cases">시공 사례</a><a href="#work">시공 분야</a><a href="#steps">시공 과정</a></nav>
+ <a class="logo" href="#top">동하이건설</a>
+ <nav aria-label="안내 메뉴"><a href="#area">출장 지역</a><a href="#faq">자주 묻는 질문</a><a class="num" href="tel:01020746138">010-2074-6138</a></nav>
+ <details class="menu"><summary aria-label="메뉴"><svg class="i-bars" aria-hidden="true"><use href="#i-bars"/></svg><svg class="i-x" aria-hidden="true"><use href="#i-x"/></svg></summary><nav aria-label="휴대폰 메뉴"><a href="#cases">시공 사례</a><a href="#work">시공 분야</a><a href="#steps">시공 과정</a><a href="#area">출장 지역</a><a href="#faq">자주 묻는 질문</a><a href="https://blog.naver.com/asxz456" target="_blank" rel="noopener">시공 블로그</a><a class="num" href="tel:01020746138">010-2074-6138</a></nav></details>
+</div></header>
+
+<main>
+<section class="hero" aria-roledescription="carousel" aria-label="시공 사진">
+  <div class="s on"><picture><source media="(max-width:760px)" srcset="img/1-frame-m.webp" width="1080" height="1920"><img fetchpriority="high" src="img/1-frame.webp" alt="파란 하늘 아래 두 집 사이에 세운 주차장 캐노피 철골" width="2400" height="1350"></picture><p class="cap in"><span class="en" lang="en">01</span>주차장 캐노피 철골</p></div>
+  <div class="s"><picture><source media="(max-width:760px)" srcset="img/1-bridge-m.webp" width="1080" height="1920"><img loading="lazy" src="img/1-bridge.webp" alt="디딤판 끝마다 논슬립을 댄 청록색 보도육교 계단" width="2400" height="1350"></picture><p class="cap in"><span class="en" lang="en">02</span>보도육교 계단 논슬립</p></div>
+  <div class="s"><picture><source media="(max-width:760px)" srcset="img/1-steel-m.webp" width="1080" height="1920"><img loading="lazy" src="img/1-steel.webp" alt="공장 입구에서 내려다본 은색 체크판 철계단과 난간" width="2400" height="1350"></picture><p class="cap in"><span class="en" lang="en">03</span>공장 입구 철계단</p></div>
+  <h1 class="say"><span class="en" lang="en">Build &amp; Repair</span> <span class="ko">대리석 한 장부터 공장 부지까지</span></h1>
+  <div class="bar in">
+  <button type="button" aria-label="주차장 캐노피 철골" aria-current="true"><i></i></button>
+  <button type="button" aria-label="보도육교 계단 논슬립"><i></i></button>
+  <button type="button" aria-label="공장 입구 철계단"><i></i></button>
+  <button type="button" class="pause" aria-label="자동 넘김 멈춤"><svg class="i-hold" aria-hidden="true"><use href="#i-hold"/></svg><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg></button>
+  </div>
+</section>
+
+<section id="cases" class="in">
+ <div class="hd rv"><h2>주요 시공 사례<span class="en" lang="en">Projects</span></h2><p>작은 사진은 같은 자리의 시공 전 모습입니다.</p></div>
+ <ul class="cases">
+ <li class="case">
+  <div class="ph"><img loading="lazy" src="img/2-slope.webp" srcset="img/2-slope-s.webp 1080w, img/2-slope.webp 1700w" sizes="(max-width:760px) 360px, 100vw" alt="비탈을 따라 놓은 철계단과 난간" width="1700" height="1100"></div><figure><img loading="lazy" src="img/2-slope-0.webp" alt="흙 비탈에 디딤돌만 놓인 모습" width="800" height="600"><span class="chip">시공 전</span></figure>
+  <div class="tx"><p class="at">야외 경사지</p><h3>철계단·난간 설치</h3><p>디딤돌이 놓여 있던 비탈에 체크판 철계단과 난간을 설치했습니다.</p><a class="more" href="https://blog.naver.com/asxz456/224491984338" target="_blank" rel="noopener">시공 과정 보기<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+ </li>
+ <li class="case">
+  <div class="ph"><img loading="lazy" src="img/2-fence.webp" srcset="img/2-fence-s.webp 1080w, img/2-fence.webp 1700w" sizes="(max-width:760px) 360px, 100vw" alt="드럼통 둘레에 세운 초록 메쉬펜스" width="1700" height="1100"></div><figure><img loading="lazy" src="img/2-fence-0.webp" alt="펜스가 없던 공장 안 드럼통 구역" width="800" height="600"><span class="chip">시공 전</span></figure>
+  <div class="tx"><p class="at">공장 내부</p><h3>메쉬펜스·출입문 설치</h3><p>드럼통 보관 구역을 메쉬펜스로 두르고 문 네 짝을 달았습니다.</p><a class="more" href="https://blog.naver.com/asxz456/224495013653" target="_blank" rel="noopener">시공 과정 보기<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+ </li>
+ <li class="case">
+  <div class="ph"><img loading="lazy" src="img/2-lift.webp" srcset="img/2-lift-s.webp 1080w, img/2-lift.webp 1700w" sizes="(max-width:760px) 360px, 100vw" alt="엘리베이터 문 앞에 놓은 두 단 합성데크 계단" width="1700" height="1100"></div><figure><img loading="lazy" src="img/2-lift-0.webp" alt="바닥보다 문턱이 높은 엘리베이터 입구" width="800" height="600"><span class="chip">시공 전</span></figure>
+  <div class="tx"><p class="at">엘리베이터 앞</p><h3>합성데크 계단 설치</h3><p>문턱이 높은 엘리베이터 앞에 두 단 계단을 만들었습니다.</p><a class="more" href="https://blog.naver.com/asxz456/224444124172" target="_blank" rel="noopener">시공 과정 보기<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+ </li>
+ <li class="case">
+  <div class="ph"><img loading="lazy" src="img/2-bridge.webp" srcset="img/2-bridge-s.webp 1080w, img/2-bridge.webp 1700w" sizes="(max-width:760px) 360px, 100vw" alt="논슬립을 댄 보도육교 계단을 아래에서 올려다본 모습" width="1700" height="1100"></div><figure><img loading="lazy" src="img/2-bridge-0.webp" alt="논슬립을 대기 전의 보도육교 계단" width="800" height="600"><span class="chip">시공 전</span></figure>
+  <div class="tx"><p class="at">보도육교</p><h3>계단 논슬립 설치</h3><p>디딤판 끝마다 미끄럼을 막는 논슬립을 댔습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%85%BC%EC%8A%AC%EB%A6%BD" target="_blank" rel="noopener">논슬립 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+ </li>
+ </ul>
+ <nav class="place" aria-label="건물별 시공 사례">
+  <a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EA%B3%B5%EC%9E%A5" target="_blank" rel="noopener">공장·창고<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+  <a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EC%83%81%EA%B0%80" target="_blank" rel="noopener">상가·건물<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+  <a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EC%95%84%ED%8C%8C%ED%8A%B8" target="_blank" rel="noopener">아파트·주택<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a>
+ </nav>
+</section>
+
+<section id="work" class="in">
+ <div class="hd rv"><h2>시공 분야<span class="en" lang="en">Services</span></h2><p>사진을 누르면 분야별 시공 사례로 이동합니다.</p></div>
+ <ul class="fan">
+  <li style="--x:66%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%82%9C%EA%B0%84" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-rail.webp" alt="건물 입구 경사로에 세운 스테인리스 난간" width="800" height="1200"></span><span class="nm"><b>계단·난간</b><span class="en" lang="en">Stairs &amp; Railing</span><span>난간, 철계단, 논슬립, 안전손잡이</span></span></a></li>
+  <li style="--x:48%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%8D%B0%ED%81%AC" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-deck.webp" alt="건물 옆을 따라 길게 새로 깐 갈색 합성데크" width="800" height="1200"></span><span class="nm"><b>데크</b><span class="en" lang="en">Deck</span><span>합성데크, 목재데크, 데크 계단, 철거</span></span></a></li>
+  <li style="--x:50%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%8C%80%EB%A6%AC%EC%84%9D" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-stone.webp" alt="새 돌판으로 바꾼 검은 기둥 대리석" width="800" height="1200"></span><span class="nm"><b>대리석</b><span class="en" lang="en">Marble</span><span>외벽, 기둥, 바닥, 계단</span></span></a></li>
+  <li style="--x:56%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EC%95%84%EC%8A%A4%EC%BD%98" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-road.webp" alt="경계석을 따라 새로 메운 보도 아스콘" width="800" height="1200"></span><span class="nm"><b>아스콘</b><span class="en" lang="en">Asphalt</span><span>공장 마당, 보도, 주차장 바닥</span></span></a></li>
+  <li style="--x:30%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%B3%BC%EB%9D%BC%EB%93%9C" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-post.webp" alt="보도 끝에 세운 검은 볼라드" width="800" height="1200"></span><span class="nm"><b>볼라드·주차장</b><span class="en" lang="en">Bollard &amp; Parking</span><span>볼라드, 주차선, 반사경, 캐노피</span></span></a></li>
+  <li style="--x:62%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%ED%9C%80%EC%8A%A4" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-fence.webp" alt="길가 화단을 따라 세운 초록 메쉬펜스" width="800" height="1200"></span><span class="nm"><b>펜스·철문</b><span class="en" lang="en">Fence &amp; Gate</span><span>메쉬펜스, 펜스 출입문, 철문</span></span></a></li>
+  <li style="--x:46%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EC%9E%90%EB%B0%94%EB%9D%BC" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-fold.webp" alt="천장 레일에 단 자바라 칸막이" width="800" height="1200"></span><span class="nm"><b>자바라·칸막이</b><span class="en" lang="en">Folding Door</span><span>자바라 칸막이, 홀딩도어</span></span></a></li>
+  <li style="--x:46%"><a href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%8B%A5%ED%8A%B8" target="_blank" rel="noopener"><span class="im"><img loading="lazy" src="img/3-duct.webp" alt="벽돌 벽을 따라 올라가는 은색 덕트" width="800" height="1200"></span><span class="nm"><b>덕트·환기</b><span class="en" lang="en">Duct &amp; Vent</span><span>덕트 모터, 배관, 환기그릴</span></span></a></li>
+ </ul>
+ <p class="etc"><b>기타 시공</b>천장, 타일, 카펫, 벽 보수, 욕실 실리콘, 표지판, 배수구 타공</p>
+</section>
+
+<section id="before">
+ <div class="hd in rv"><h2>시공 전후<span class="en" lang="en">Before &amp; After</span></h2><p>노후 철계단을 합성데크로 마감했습니다.</p></div>
+ <div class="wipe"><div class="pin">
+  <picture><source media="(max-width:760px)" srcset="img/4-a-m.webp" width="1080" height="1920"><img loading="lazy" src="img/4-a.webp" alt="타일이 깨지고 녹이 슨 철계단" width="2400" height="1350"></picture><picture class="aft"><source media="(max-width:760px)" srcset="img/4-b-m.webp" width="1080" height="1920"><img loading="lazy" src="img/4-b.webp" alt="같은 계단에 회색 합성데크를 덮은 모습" width="2400" height="1350"></picture>
+  <i><span class="chip">시공 전</span><span class="chip o">시공 후</span></i>
+  <input type="range" min="0" max="100" value="50" aria-label="옆으로 밀어 시공 전과 후 비교">
+ </div></div>
+ <div class="in pairs">
+  <figure><button type="button" aria-label="옥상 합성데크 교체 전후 크게 보기"><img loading="lazy" src="img/roof-1.webp" alt="널이 벌어지고 꺼진 옥상 데크" width="1200" height="1416"><img loading="lazy" src="img/roof-2.webp" srcset="img/roof-2-s.webp 1080w, img/roof-2.webp 1800w" sizes="(max-width:760px) 360px, 100vw" alt="합성데크로 새로 깐 옥상 바닥" width="1800" height="1964"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>옥상 합성데크 교체</figcaption></figure>
+  <figure><button type="button" aria-label="출입구 자바라 홀딩도어 설치 전후 크게 보기"><img loading="lazy" src="img/door-1.webp" alt="문이 없어 안이 다 보이는 출입구" width="1200" height="1280"><img loading="lazy" src="img/door-2.webp" alt="출입구에 단 자바라 홀딩도어" width="1200" height="1328"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>출입구 자바라 홀딩도어 설치</figcaption></figure>
+  <figure><button type="button" aria-label="바닥 데코타일 교체 전후 크게 보기"><img loading="lazy" src="img/h-floor-1.webp" alt="낡고 들뜬 바닥 데코타일" width="900" height="1125"><img loading="lazy" src="img/h-floor-2.webp" alt="새 데코타일을 깐 바닥" width="900" height="1125"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>바닥 데코타일 교체</figcaption></figure>
+  <figure><button type="button" aria-label="철계단 철문 제작·설치 전후 크게 보기"><img loading="lazy" src="img/gate-1.webp" alt="난간 옆이 트여 있는 철계단" width="900" height="1200"><img loading="lazy" src="img/gate-2.webp" alt="난간과 벽 사이를 막은 검은 철문" width="900" height="1200"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>철계단 철문 제작·설치</figcaption></figure>
+ </div>
+</section>
+
+<section id="steps">
+ <div class="tx rv"><h2>시공 과정<span class="en" lang="en">Process</span></h2>
+  <p>벽에 달 수 없는 난간은 바닥에 세웁니다. 구간마다 벽 높이가 다른 골목 계단이라, 디딤판에 기둥을 고정하고 스테인리스 손잡이를 이었습니다.</p>
+  <dl><div><dt>기둥 고정</dt><dd>원형 받침판, 앵커 볼트</dd></div><div><dt>수직 확인</dt><dd>수평자</dd></div><div><dt>연결</dt><dd>볼 이음, 용접</dd></div><div><dt>이음부 마감</dt><dd>그라인더</dd></div></dl>
+  <a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%82%9C%EA%B0%84" target="_blank" rel="noopener">난간 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+ <div class="reel">
+  <ol tabindex="0" aria-label="난간 시공 순서">
+  <li><img loading="lazy" src="img/5-1.webp" alt="난간이 없는 골목 계단" width="1000" height="1250"><p><span class="en" lang="en">01</span>시공 전</p></li>
+  <li><img loading="lazy" src="img/5-2.webp" alt="앵커 볼트와 받침판을 놓고 망치로 기둥 밑을 고정하는 손" width="1000" height="1250"><p><span class="en" lang="en">02</span>받침판·앵커 볼트로 기둥 고정</p></li>
+  <li><img loading="lazy" src="img/5-3.webp" alt="스테인리스 기둥에 수평자를 대고 보는 모습" width="1000" height="1250"><p><span class="en" lang="en">03</span>수평자로 기둥 수직 확인</p></li>
+  <li><img loading="lazy" src="img/5-4.webp" alt="기둥 밑동을 용접하는 불꽃" width="1000" height="1250"><p><span class="en" lang="en">04</span>기둥 하단 용접</p></li>
+  <li><img loading="lazy" src="img/5-5.webp" alt="계단에 앉아 기둥 위에 손잡이를 얹는 모습" width="1000" height="1250"><p><span class="en" lang="en">05</span>기둥 위 손잡이 설치</p></li>
+  <li><img loading="lazy" src="img/5-6.webp" alt="둥근 이음부를 그라인더로 갈아 내는 모습" width="1000" height="1250"><p><span class="en" lang="en">06</span>이음부 그라인더 마감</p></li>
+  <li><img loading="lazy" src="img/5-7.webp" alt="계단 경사를 따라 이어진 스테인리스 난간" width="1000" height="1250"><p><span class="en" lang="en">07</span>시공 완료</p></li>
+  </ol>
+  <div class="ctl"><button type="button" class="prev" aria-label="이전 단계"><svg class="i-prev" aria-hidden="true"><use href="#i-prev"/></svg></button><button type="button" class="next" aria-label="다음 단계"><svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></button><i></i></div>
+ </div>
+</section>
+
+<section id="inside" class="in">
+ <div class="hd rv"><h2>내부 기록<span class="en" lang="en">Inside</span></h2><p>마감하면 가려지는 부분을 공사 중에 촬영했습니다.</p></div>
+ <div class="tabs" role="tablist" aria-label="시공 부위">
+  <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">데크 하부</button>
+  <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false">대리석 후면</button>
+  <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false">천장 내부</button>
+  <button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false">벽체 내부</button>
+  <button type="button" role="tab" id="t5" aria-controls="p5" aria-selected="false">볼라드 기초</button>
+  <button type="button" role="tab" id="t6" aria-controls="p6" aria-selected="false">아스콘 하부</button>
+ </div>
+ <div class="pane" role="tabpanel" id="p1" aria-labelledby="t1">
+  <img loading="lazy" src="img/6-deck.webp" srcset="img/6-deck-s.webp 1080w, img/6-deck.webp 1500w" sizes="(max-width:760px) 360px, 100vw" alt="흙바닥 위에 격자로 짠 각관 틀" width="1500" height="1125">
+  <div class="tx"><p class="at">마당 데크 설치</p><h3>각관으로 짠 하부 틀</h3><p>받침을 놓고 각관을 격자로 짠 뒤, 그&nbsp;위에 데크판을 깔았습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%8D%B0%ED%81%AC" target="_blank" rel="noopener">데크 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+  <div class="duo"><figure><img loading="lazy" src="img/e-deck-1.webp" alt="디딤돌이 놓인 잔디 마당" width="900" height="675"><span class="chip">시공 전</span></figure><figure><img loading="lazy" src="img/e-deck-3.webp" alt="회색 데크판을 다 깐 바닥" width="900" height="675"><span class="chip o">시공 후</span></figure></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p2" aria-labelledby="t2">
+  <img loading="lazy" src="img/6-stone.webp" srcset="img/6-stone-s.webp 1080w, img/6-stone.webp 1500w" sizes="(max-width:760px) 360px, 100vw" alt="돌판을 떼어 낸 기둥 속과 ㄱ자 철물" width="1500" height="1125">
+  <div class="tx"><p class="at">건물 기둥 대리석 교체</p><h3>석재를 잡아 주는 ㄱ자 철물</h3><p>주차 차량과 부딪혀 깨진 석재 두 장을 철거하고, 새&nbsp;석재로 교체했습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%8C%80%EB%A6%AC%EC%84%9D" target="_blank" rel="noopener">대리석 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+  <div class="duo"><figure><img loading="lazy" src="img/e-stone-1.webp" alt="모서리가 깨져 속이 드러난 기둥 대리석" width="900" height="675"><span class="chip">시공 전</span></figure><figure><img loading="lazy" src="img/e-stone-3.webp" alt="새 돌판을 붙인 기둥 대리석" width="900" height="675"><span class="chip o">시공 후</span></figure></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p3" aria-labelledby="t3">
+  <img loading="lazy" src="img/6-ceil.webp" srcset="img/6-ceil-s.webp 1080w, img/6-ceil.webp 1500w" sizes="(max-width:760px) 360px, 100vw" alt="천장판을 떼어 드러난 배관과 나무 틀" width="1500" height="1125">
+  <div class="tx"><p class="at">욕실 천장 교체</p><h3>배관과 목재 틀</h3><p>기존 천장판을 철거하고 새&nbsp;천장을 설치했습니다. 배관을 살필 수 있도록 점검구를 냈습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EC%B2%9C%EC%9E%A5" target="_blank" rel="noopener">천장 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+  <div class="duo"><figure><img loading="lazy" src="img/e-ceil-1.webp" alt="판 이음이 보이는 기존 욕실 천장" width="900" height="675"><span class="chip">시공 전</span></figure><figure><img loading="lazy" src="img/e-ceil-3.webp" alt="점검구를 낸 새 흰 천장" width="900" height="675"><span class="chip o">시공 후</span></figure></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p4" aria-labelledby="t4">
+  <img loading="lazy" src="img/6-wall.webp" srcset="img/6-wall-s.webp 1080w, img/6-wall.webp 1500w" sizes="(max-width:760px) 360px, 100vw" alt="판을 떼어 내 드러난 금속 뼈대" width="1500" height="1125">
+  <div class="tx"><p class="at">주차장 벽 CRC보드 교체</p><h3>보드를 받치는 금속 골조</h3><p>차량 충돌로 파손된 보드를 철거하고, 골조 앞에 새&nbsp;보드를 댔습니다. 이음을 메우고 도장했습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=CRC%EB%B3%B4%EB%93%9C" target="_blank" rel="noopener">CRC보드 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+  <div class="duo"><figure><img loading="lazy" src="img/e-wall-1.webp" alt="차에 부딪혀 깨진 주차장 벽" width="900" height="675"><span class="chip">시공 전</span></figure><figure><img loading="lazy" src="img/e-wall-3.webp" alt="새 판을 대고 칠한 주차장 벽" width="900" height="675"><span class="chip o">시공 후</span></figure></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p5" aria-labelledby="t5">
+  <img loading="lazy" src="img/6-post.webp" srcset="img/6-post-s.webp 1080w, img/6-post.webp 1500w" sizes="(max-width:760px) 360px, 100vw" alt="통을 묻으려고 네모나게 판 자리와 장비" width="1500" height="1125">
+  <div class="tx"><p class="at">이동식 볼라드 설치</p><h3>기둥을 꽂는 매립부</h3><p>보도블록을 걷어 내고 판&nbsp;자리에 원형 통을 매립했습니다. 둘레를 메운 뒤 기둥을 꽂았습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%B3%BC%EB%9D%BC%EB%93%9C" target="_blank" rel="noopener">볼라드 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+  <div class="duo"><figure><img loading="lazy" src="img/e-post-1.webp" alt="볼라드를 세우기 전 보도" width="900" height="675"><span class="chip">시공 전</span></figure><figure><img loading="lazy" src="img/e-post-3.webp" alt="통에 꽂아 세운 스테인리스 볼라드" width="900" height="675"><span class="chip o">시공 후</span></figure></div>
+ </div>
+ <div class="pane" role="tabpanel" id="p6" aria-labelledby="t6">
+  <img loading="lazy" src="img/6-road.webp" srcset="img/6-road-s.webp 1080w, img/6-road.webp 1500w" sizes="(max-width:760px) 360px, 100vw" alt="걷어 낸 자리에 채운 쇄석" width="1500" height="1125">
+  <div class="tx"><p class="at">통로 가장자리 아스콘 보수</p><h3>쇄석으로 채운 바탕</h3><p>파손된 가장자리를 곧게 걷어 내고 쇄석을 채웠습니다. 그&nbsp;위에 새&nbsp;아스콘을 깔았습니다.</p><a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EC%95%84%EC%8A%A4%EC%BD%98" target="_blank" rel="noopener">아스콘 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
+  <div class="duo"><figure><img loading="lazy" src="img/e-road-1.webp" alt="부서져 구멍이 난 아스팔트 가장자리" width="900" height="675"><span class="chip">시공 전</span></figure><figure><img loading="lazy" src="img/e-road-3.webp" alt="새 아스콘을 깐 통로 가장자리" width="900" height="675"><span class="chip o">시공 후</span></figure></div>
+ </div>
+</section>
+
+<section id="field" class="in"><div class="box">
+ <div class="stage">
+  <div class="s on" style="--at:44%"><picture><source media="(max-width:760px)" srcset="img/7-cut-m.webp" width="1000" height="1500"><img loading="lazy" src="img/7-cut.webp" alt="새 대리석 판을 그라인더로 자르는 모습" width="2400" height="1350"></picture></div>
+  <div class="s" style="--at:42%"><picture><source media="(max-width:760px)" srcset="img/7-drill-m.webp" width="1000" height="1500"><img loading="lazy" src="img/7-drill.webp" alt="벽에 드릴로 구멍을 뚫으며 집진 호스를 대는 모습" width="2400" height="1350"></picture></div>
+  <div class="s" style="--at:36%"><picture><source media="(max-width:760px)" srcset="img/7-weld-m.webp" width="1000" height="1500"><img loading="lazy" src="img/7-weld.webp" alt="옥상 데크 가장자리를 용접하는 작업자" width="2400" height="1350"></picture></div>
+  <div class="s" style="--at:52%"><picture><source media="(max-width:760px)" srcset="img/7-clip-m.webp" width="1000" height="1500"><img loading="lazy" src="img/7-clip.webp" alt="합성데크 판을 잡는 클립에 나사를 조이는 모습" width="2400" height="1350"></picture></div>
+ </div>
+ <div class="side"><h2>현장 작업<span class="en" lang="en">On Site</span></h2>
+  <p>석재는 현장에서 재단하고, 철물은 그&nbsp;자리에서 용접합니다.</p>
+  <div class="picks" role="group" aria-label="작업 고르기">
+  <button type="button" aria-current="true"><b>재단</b><span>기둥 대리석</span></button>
+  <button type="button"><b>타공</b><span>실내 안전손잡이</span></button>
+  <button type="button"><b>용접</b><span>옥상 합성데크</span></button>
+  <button type="button"><b>고정</b><span>옥상 합성데크</span></button>
+  </div></div>
+</div></section>
+
+<section id="blog" class="in">
+ <img loading="lazy" src="img/8-night.webp" srcset="img/8-night-s.webp 1080w, img/8-night.webp 2000w" sizes="(max-width:760px) 360px, 100vw" alt="밤에 완성한 주차장 캐노피" width="2000" height="1250">
+ <div class="rv"><h2>시공 블로그<span class="en" lang="en">Journal</span></h2><p>시공 전부터 마감까지, 시공 과정 130편을 공개합니다.</p>
+ <ul>
+  <li><a href="https://blog.naver.com/asxz456/224526633404" target="_blank" rel="noopener"><b>주차장 벽체 CRC보드 교체</b><time datetime="2026-12-22">12.22</time></a></li>
+  <li><a href="https://blog.naver.com/asxz456/224525512941" target="_blank" rel="noopener"><b>상가 철계단 목재데크 시공</b><time datetime="2026-12-21">12.21</time></a></li>
+  <li><a href="https://blog.naver.com/asxz456/224522781790" target="_blank" rel="noopener"><b>옥상 합성데크 교체</b><time datetime="2026-12-19">12.19</time></a></li>
+  <li><a href="https://blog.naver.com/asxz456/224522012716" target="_blank" rel="noopener"><b>세탁기 받침대 용접·고정</b><time datetime="2026-12-18">12.18</time></a></li>
+ </ul>
+ <a class="btn" href="https://blog.naver.com/asxz456" target="_blank" rel="noopener">시공 블로그 보기</a></div>
+</section>
+
+<section id="photo">
+ <div class="hd in rv"><h2>사진 견적<span class="en" lang="en">Estimate</span></h2><p>견적은 사진 두 장으로 시작합니다. 문자로 보내 주시면 작업 범위부터 안내해 드립니다.</p></div>
+ <ol class="in">
+  <li><img loading="lazy" src="img/9-far.webp" alt="웅덩이가 고이고 갈라진 주차장 바닥 전체" width="900" height="1125"><b><span class="en" lang="en">01</span>전체 사진</b><span>보수할 곳과 주변이 함께 보이도록 한&nbsp;장</span></li>
+  <li><img loading="lazy" src="img/9-near.webp" alt="거북 등처럼 갈라진 아스콘 바닥" width="900" height="1125"><b><span class="en" lang="en">02</span>근접 사진</b><span>파손된 부분이 선명하게 보이도록 한&nbsp;장</span></li>
+  <li><p class="sms"><span>문자 예시</span>○○시 ○○동 상가 주차장입니다. 바닥이 갈라지고 비가 오면 물이 고입니다. 이 부분만 새로 포장할 수 있을까요?</p><b><span class="en" lang="en">03</span>현장 위치와 요청 사항</b><span>시·군·구와 원하시는 작업 내용</span></li>
+ </ol>
+ <div class="in call"><a class="num" href="tel:01020746138">010-2074-6138</a><a class="btn" href="sms:01020746138">문자로 사진 보내기</a></div>
+</section>
+
+<section id="area" class="in two">
+ <h2>출장 지역<span class="en" lang="en">Area</span></h2>
+ <dl>
+  <div><dt>서울</dt><dd>25개 구 전 지역</dd></div>
+  <div><dt>인천</dt><dd>강화·옹진 포함 전 지역</dd></div>
+  <div><dt>경기</dt><dd>31개 시·군 전 지역</dd></div>
+  <div><dt>강원</dt><dd>춘천, 원주, 홍천, 횡성, 철원, 화천, 양구, 인제</dd></div>
+  <div><dt>충청</dt><dd>대전, 세종, 청주, 충주, 제천, 진천, 음성, 증평, 괴산, 천안, 아산, 공주, 당진, 서산, 보령, 예산, 홍성</dd></div>
+  <div><dt>그 외</dt><dd>전국 출장 가능합니다. 현장 위치와 작업 범위를 먼저 확인합니다.</dd></div>
+ </dl>
+</section>
+
+<section id="faq" class="in two">
+ <h2>자주 묻는 질문<span class="en" lang="en">FAQ</span></h2>
+ <div class="qa">
+  <details name="faq"><summary>계단은 디딤판만 교체할 수 있나요?<svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>받침틀이 튼튼하면 디딤판만 교체하는 방법도 있습니다. 녹이 받침틀까지 번졌다면 새 판을 고정할 자리가 약해진 상태라, 받침틀까지 함께 교체하는 편이 좋습니다.</p></details>
+  <details name="faq"><summary>대리석 이음이 벌어지면 교체해야 하나요?<svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>살짝 벌어진 정도라면 메움재만 다시 채워 보수할 수 있습니다. 길게 갈라져 벌어진 석재는 메워도 다시 떨어지기 쉬워 새 석재로 교체합니다.</p></details>
+  <details name="faq"><summary>벽 보드에 금이 가면 교체해야 하나요?<svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>금이 가늘고 보드가 흔들리지 않으면 메워서 보수하기도 합니다. 눌렀을 때 움직이면 뒤쪽 고정이 풀린 경우가 많아, 보드째 교체하는 편이 낫습니다.</p></details>
+  <details name="faq"><summary>합성데크도 오일스테인을 칠해야 하나요?<svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>목재 데크처럼 해마다 칠하는 관리는 보통 하지 않습니다. 흙이나 낙엽이 쌓이면 물로 씻어 내는 정도로 관리합니다.</p></details>
+  <details name="faq"><summary>데크 철거 비용은 무엇에 따라 달라지나요?<svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>계단 단수와 계단참 넓이, 하부 틀까지 철거하는지 여부, 폐자재 양에 따라 달라지는 경우가 많습니다.</p></details>
+ </div>
+</section>
+</main>
+
+<footer class="foot"><div class="in">
+ <div><strong>동하이건설</strong><p>건물 보수·시설물 시공</p></div>
+ <a class="num" href="tel:01020746138">010-2074-6138</a>
+ <nav aria-label="아래 메뉴"><a href="#cases">시공 사례</a><a href="#work">시공 분야</a><a href="#steps">시공 과정</a><a href="#area">출장 지역</a><a href="#faq">자주 묻는 질문</a><a href="https://blog.naver.com/asxz456" target="_blank" rel="noopener">시공 블로그</a></nav>
+ <p>대표자, 주소, 사업자등록번호 자리</p>
+</div></footer>
+
+<div class="dock"><a class="t" href="tel:01020746138"><svg class="i-tel" aria-hidden="true"><use href="#i-tel"/></svg><span>전화 상담</span></a><a class="m" href="sms:01020746138"><svg class="i-pic" aria-hidden="true"><use href="#i-pic"/></svg><span>사진 견적</span></a></div>
+<a class="up" href="#top" aria-label="맨 위로"><svg class="i-up" aria-hidden="true"><use href="#i-up"/></svg></a>
+<dialog id="qr" aria-labelledby="qrt"><svg class="qr" aria-label="010-2074-6138 문자 작성용 QR 코드" role="img" viewBox="0 0 29 29" shape-rendering="crispEdges"><rect width="29" height="29" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM19 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM18 5h1v1h-1zM24 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM13 6h1v1h-1zM15 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM18 7h1v1h-1zM20 7h1v1h-1zM21 7h1v1h-1zM22 7h1v1h-1zM24 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM21 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM18 9h1v1h-1zM24 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM16 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM23 13h1v1h-1zM24 13h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM24 14h1v1h-1zM6 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM4 16h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM14 17h1v1h-1zM16 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM20 18h1v1h-1zM23 18h1v1h-1zM4 19h1v1h-1zM10 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM21 20h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM24 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM20 22h1v1h-1zM24 22h1v1h-1zM4 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM15 23h1v1h-1zM19 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM23 24h1v1h-1z" fill="#111827"/></svg><p id="qrt">휴대폰 카메라로 비추면<br>문자 창이 열립니다.</p><form method="dialog"><button>닫기</button></form></dialog>
+<dialog id="zoom" aria-labelledby="zt"><div class="zh"><h3 id="zt"></h3><form method="dialog"><button aria-label="닫기"><svg class="i-x" aria-hidden="true"><use href="#i-x"/></svg></button></form></div><div class="zb"><figure><img alt="" width="900" height="1125"><span class="chip">시공 전</span></figure><figure><img alt="" width="900" height="1125"><span class="chip o">시공 후</span></figure></div><div class="zf"><button type="button" class="prev"><svg class="i-prev" aria-hidden="true"><use href="#i-prev"/></svg>이전</button><span class="no"></span><button type="button" class="next">다음<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></button></div></dialog>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),all=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const hero=$('.hero'),wipe=$('.wipe'),pin=$('.pin'),range=$('input',pin);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+
+// 스크롤할 때마다 자리를 직접 잰다(IntersectionObserver는 링크 미리보기처럼 끼워 넣은 화면에서 자리를 잘못 잰다)
+// 1) 머리 아래 선 2) 메뉴에서 지금 칸 3) 맨 위로 단추 4) 떠오르기 5) 계단 전후 사진
+let wait=all('.rv'),byHand=false;
+const nav=all('.top>.in>nav a[href^="#"]');
+const mark=()=>{
+ const H=innerHeight,h=hero.getBoundingClientRect();
+ root.classList.toggle('solid',scrollY>8);root.classList.toggle('past',h.bottom<H*.5);
+ for(const n of nav){const r=$(n.hash).getBoundingClientRect(),on=r.top<=H*.45&&r.bottom>H*.45;if(on!==n.hasAttribute('aria-current'))on?n.setAttribute('aria-current','true'):n.removeAttribute('aria-current')}
+ wait=wait.filter(e=>{const r=e.getBoundingClientRect();if(r.top<H*.84){e.classList.add('on');return false}return true});
+ const w=wipe.getBoundingClientRect(),run=w.height-pin.offsetHeight;
+ if(w.bottom<0||w.top>H)byHand=false;
+ if(run>40&&!byHand){const v=93-93*clamp(((parseFloat(getComputedStyle(pin).top)-w.top)/run-.08)/.72,0,1);pin.style.setProperty('--x',v+'%');range.value=v}
+};
+let due=0;const soon=()=>{due||(due=requestAnimationFrame(()=>{due=0;mark()}))};
+addEventListener('scroll',soon,{passive:true,capture:true});addEventListener('resize',soon);addEventListener('load',mark);mark();
+range.addEventListener('input',()=>{byHand=true;pin.style.setProperty('--x',range.value+'%')});
+
+// 겹쳐 둔 사진 가운데 하나만 보이기
+const swap=(L,B,i,was)=>{
+ L.forEach((l,k)=>{l.classList.toggle('on',k==i);l.classList.toggle('was',k==was&&k!=i)});
+ B.forEach((b,k)=>k==i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+};
+
+// 첫 화면: 6초마다 넘어간다. 멈춤 단추가 있고, 화면 밖이거나 글쇠로 고르는 동안에는 쉰다
+{
+ const S=all('.s',hero),B=all('.bar button:not(.pause)',hero),btn=$('.pause',hero);
+ let i=0,t=0,hold=calm,busy=false;
+ const arm=()=>{clearTimeout(t);if(!hold&&!busy)t=setTimeout(()=>{hero.getBoundingClientRect().bottom>80&&!document.hidden?go(i+1):arm()},6000)};
+ const go=k=>{const was=i;i=(k+S.length)%S.length;if(i!=was)swap(S,B,i,was);arm()};
+ const show=()=>{hero.classList.toggle('held',hold);btn.setAttribute('aria-label',hold?'자동 넘김 켜기':'자동 넘김 멈춤')};
+ B.forEach((b,k)=>b.addEventListener('click',()=>go(k)));
+ btn.addEventListener('click',()=>{hold=!hold;show();arm()});
+ hero.addEventListener('focusin',e=>{busy=e.target.matches(':focus-visible');arm()});
+ hero.addEventListener('focusout',()=>{busy=false;arm()});
+ let x0=null; // 손가락으로 옆으로 밀기
+ hero.addEventListener('pointerdown',e=>{x0=e.pointerType=='touch'&&!e.target.closest('button')?e.clientX:null});
+ hero.addEventListener('pointerup',e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40)go(i+(e.clientX<x0?1:-1));x0=null});
+ show();arm();
+}
+
+// 난간 세우는 순서: 옆으로 미는 줄
+{
+ const box=$('.reel'),row=$('ol',box),prev=$('.prev',box),next=$('.next',box);
+ const w=()=>row.children[1].offsetLeft-row.children[0].offsetLeft;
+ const tick=()=>{const end=row.scrollWidth-row.clientWidth;box.style.setProperty('--p',clamp((row.scrollLeft+row.clientWidth)/row.scrollWidth,0,1));prev.disabled=row.scrollLeft<4;next.disabled=row.scrollLeft>end-4};
+ prev.addEventListener('click',()=>row.scrollBy({left:-w(),behavior:calm?'auto':'smooth'}));
+ next.addEventListener('click',()=>row.scrollBy({left:w(),behavior:calm?'auto':'smooth'}));
+ row.addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);addEventListener('load',tick);tick();
+}
+
+// 현장 작업
+{
+ const S=all('#field .s'),B=all('.picks button');let i=0;
+ B.forEach((b,k)=>b.addEventListener('click',()=>{if(k!=i){swap(S,B,k,i);i=k}}));
+}
+
+// 마감 전에 남긴 내부 기록
+const tabs=all('[role=tab]'),pick=(k,f)=>tabs.forEach((t,i)=>{
+ t.setAttribute('aria-selected',i==k);t.tabIndex=i==k?0:-1;$('#'+t.getAttribute('aria-controls')).hidden=i!=k;
+ if(i==k&&f){t.focus({preventScroll:true});const b=t.parentNode;b.scrollTo({left:t.offsetLeft-b.offsetLeft-b.clientWidth/2+t.offsetWidth/2,behavior:calm?'auto':'smooth'})}});
+tabs.forEach((t,i)=>{
+ t.addEventListener('click',()=>pick(i,1));
+ t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1,Home:-i,End:tabs.length-1-i}[e.key];if(d!==undefined){e.preventDefault();pick((i+d+tabs.length)%tabs.length,1)}});
+});
+pick(0);
+
+// 시공 전후 크게 보기
+const zoom=$('#zoom'),P=all('.pairs button');let z=0;
+const big=k=>{
+ z=(k+P.length)%P.length;const from=all('img',P[z]);
+ all('.zb img',zoom).forEach((m,i)=>{m.src=from[i].src;m.alt=from[i].alt});
+ $('h3',zoom).textContent=$('figcaption',P[z].parentNode).textContent;$('.no',zoom).textContent=`${z+1} / ${P.length}`;
+};
+P.forEach((b,k)=>b.addEventListener('click',()=>{big(k);zoom.showModal()}));
+$('.prev',zoom).addEventListener('click',()=>big(z-1));$('.next',zoom).addEventListener('click',()=>big(z+1));
+zoom.addEventListener('keydown',e=>{if(e.key=='ArrowLeft')big(z-1);if(e.key=='ArrowRight')big(z+1)});
+
+// PC에서는 문자 앱이 없으니 QR을 띄운다
+const qr=$('#qr');
+for(const a of all('a[href^="sms:"]'))a.addEventListener('click',e=>{if(matchMedia('(hover:hover) and (pointer:fine)').matches){e.preventDefault();qr.showModal()}});
+for(const d of [qr,zoom])d.addEventListener('click',e=>{if(e.target===d)d.close()});
+
+// 휴대폰 메뉴는 고르면 닫힌다
+const menu=$('.menu');
+menu.addEventListener('toggle',()=>root.classList.toggle('open',menu.open));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&menu.open){menu.open=false;$('summary',menu).focus()}});
+}
+</script>
+</body>
+</html>
