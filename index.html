@@ -19,22 +19,22 @@
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="preload" href="fonts/NotoSansKR-700.subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/Jost-latin-v20.woff2" as="font" type="font/woff2" crossorigin>
-<script>matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.add('js')</script>
+<link rel="preload" href="fonts/Manrope-latin-v4.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
 <style>
 @font-face{font-family:Kr;src:url(fonts/NotoSansKR-350.subset.woff2) format('woff2');font-weight:300 400;font-display:swap}
 @font-face{font-family:Kr;src:url(fonts/NotoSansKR-500.subset.woff2) format('woff2');font-weight:500 600;font-display:swap}
 @font-face{font-family:Kr;src:url(fonts/NotoSansKR-700.subset.woff2) format('woff2');font-weight:700;font-display:swap}
-@font-face{font-family:En;src:url(fonts/Jost-latin-v20.woff2) format('woff2');font-weight:300 700;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
+@font-face{font-family:En;src:url(fonts/Manrope-latin-v4.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
 @property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
-/* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 같은 깊이로 맞춘 것: --dark 남색 판 · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
-   글꼴 둘: 한글 Kr(본고딕 350 · 500 · 700), 영문 · 숫자 En(Jost). En은 로마자 · 숫자에만 걸려(unicode-range) 한글 사이의 숫자도 저절로 영문 글꼴이 된다. 크기는 --h1 · --h2 · --h3 · --b 넷 */
-:root{color-scheme:light;--ink:#151b27;--dark:#1a2f52;--pt:#a6531a;--pl:#c8671f;--pf:#b65b1d;--pc:#fff;--pt2:#f1ae78;--sub:#4d535d;--line:#e1e4e9;--pale:#f4f5f7;--foot:#aab5c6;
---g:clamp(20px,4.72vw,96px);--w:1400px;--top:84px;--gap:clamp(84px,9.4vw,164px);--ease:cubic-bezier(.2,.7,.2,1);
---h1:clamp(46px,6.3vw,120px);--h2:clamp(29px,3.1vw,52px);--h3:clamp(21px,1.75vw,29px);--b:clamp(16.5px,1.18vw,19px)}
+/* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 사진 톤에 맞춰 누른 것: --dark 남색 판(딱지 · 현장 작업 · 맨 아래) · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
+   글꼴 둘: 한글 문장은 Kr(본고딕 350 · 500 · 700, 문장 속 숫자도), 영문 제목과 번호 · 날짜 · 전화번호는 En(만로프, .en · .num · time에만). 크기는 --h1 · --h2 · --h3 · --b 넷 */
+:root{color-scheme:light;--ink:#151b27;--dark:#1f2c42;--pt:#a6531a;--pl:#c8671f;--pf:#b65b1d;--pc:#fff;--pt2:#eaa067;--sub:#4d535d;--line:#e1e4e9;--pale:#f4f5f7;--foot:#adb7c5;
+--g:clamp(20px,4.72vw,96px);--w:1400px;--top:84px;--gap:clamp(84px,9.4vw,164px);--ease:cubic-bezier(.22,.61,.36,1);--soft:cubic-bezier(.45,.05,.2,1);
+--h1:clamp(46px,6.1vw,116px);--h2:clamp(29px,3.1vw,52px);--h3:clamp(21px,1.75vw,29px);--b:clamp(16.5px,1.18vw,19px)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:#fff;color:var(--sub);font:400 var(--b)/1.75 En,Kr,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere}
+body{background:#fff;color:var(--sub);font:400 var(--b)/1.75 Kr,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.022em;word-break:keep-all;overflow-wrap:anywhere}
 [hidden]{display:none!important}
 p{text-wrap:pretty}
 img{display:block;width:100%;height:auto;object-fit:cover;background:#e3e6ea}
@@ -46,25 +46,26 @@ h1,h2,h3,b,strong,dt,summary{color:var(--ink);font-weight:500}
 h2,h3,.logo{font-weight:700;letter-spacing:-.045em}
 h2{font-size:var(--h2);line-height:1.32;text-wrap:balance}
 h3{font-size:var(--h3);line-height:1.42}
-.en{font-weight:400;letter-spacing:0}
-h2 .en{margin-left:.3em;color:var(--pl);font-size:1.03em;letter-spacing:-.015em}
+.en,.num,time{font-family:En,Kr,sans-serif;font-weight:600;letter-spacing:-.02em}
+h2 .en{margin-left:.3em;color:var(--pl);font-size:.92em;letter-spacing:-.045em}
+h2+p{color:var(--ink);font-weight:500;letter-spacing:-.03em}
 svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 :focus-visible{outline:3px solid var(--pt);outline-offset:3px}
 .in{width:100%;max-width:calc(var(--w) + var(--g)*2);margin-inline:auto;padding-inline:var(--g)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:8px 36px;background:var(--pf);color:var(--pc);font-weight:500;white-space:nowrap;transition:background .3s}
-.more{display:inline-flex;align-items:center;gap:4px;padding:8px 0;color:var(--ink);font-weight:500;line-height:1.5;white-space:nowrap;transition:color .3s}
-.more svg{width:18px;height:18px;transition:transform .35s var(--ease)}
+.more{display:inline-flex;align-items:center;gap:4px;padding:8px 0;color:var(--ink);font-weight:500;line-height:1.5;white-space:nowrap;transition:color .45s}
+.more svg{width:18px;height:18px;transition:transform .45s var(--soft)}
 .more:hover,.case:hover .more{color:var(--pt)}
-.more:hover svg,.case:hover .more svg{transform:translateX(5px)}
+.more:hover svg,.case:hover .more svg{transform:translateX(6px)}
 .at{color:var(--pt);font-weight:500}
 .chip{display:inline-block;padding:6px 13px;background:var(--dark);color:#fff;font-size:14.5px;font-weight:500;line-height:1.4;white-space:nowrap}
 .chip.o{background:var(--pf);color:var(--pc)}
 .hd{text-align:center;margin-bottom:clamp(34px,4vw,66px)}
-.hd p{margin-top:14px;color:var(--ink);font-size:clamp(16.5px,1.32vw,21px)}
-.num{color:var(--ink);font-weight:400;letter-spacing:0;white-space:nowrap}
+.hd p{margin-top:14px;font-size:clamp(16.5px,1.28vw,20.5px)}
+.num{color:var(--ink);white-space:nowrap}
 
 /* 스크롤에 맞춰 떠오르기: c.js가 html에 js를 붙였을 때만 숨겨 둔다 */
-.js .rv{opacity:0;translate:0 32px;transition:opacity 1s var(--ease),translate 1s var(--ease)}
+.js .rv{opacity:0;translate:0 24px;transition:opacity .9s var(--ease),translate .9s var(--ease)}
 .js .rv.on{opacity:1;translate:none}
 
 /* 머리: 늘 희다 */
@@ -75,7 +76,7 @@ svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:
 .top nav+.logo+nav{justify-content:flex-end}
 .top nav a{padding:12px 0;font-size:clamp(16.5px,1.22vw,19px);font-weight:500;transition:color .3s}
 .top>.in>nav a:hover,.top>.in>nav a[aria-current]{color:var(--pt)}
-.top nav .num{font-size:clamp(19px,1.48vw,23px)}
+.top nav .num{font-size:clamp(18px,1.4vw,22px);font-weight:600}
 .logo{color:var(--ink);font-size:clamp(26px,2.25vw,35px);line-height:1.3;white-space:nowrap}
 .menu{display:none}
 
@@ -85,7 +86,7 @@ main{padding-top:var(--top)}
 .s{position:absolute;inset:0;z-index:0;opacity:0;visibility:hidden;transition:opacity 1.4s,visibility 0s 1.4s}
 .s.was{z-index:1;opacity:1;visibility:visible;transition:none}
 .s.on{z-index:2;opacity:1;visibility:visible;transition:opacity 1.4s}
-.s img,.pin img{position:absolute;inset:0;height:100%}
+.s img{position:absolute;inset:0;height:100%}
 .hero .s img{object-position:50% 14%}
 .hero .s.on img,.hero .s.was img,#field .s.on img,#field .s.was img{animation:drift 9s linear both}
 .hero.held .s img{animation-play-state:paused}
@@ -94,7 +95,7 @@ main{padding-top:var(--top)}
 .hero .s:first-child{--a:.18}
 .say{position:absolute;z-index:3;inset:16.5% 0 auto;padding-inline:var(--g);text-align:center;pointer-events:none}
 .say span{display:block;color:#fff}
-.say .en{text-transform:uppercase;font-size:var(--h1);font-weight:500;line-height:1.1;letter-spacing:.005em;animation:rise 1.2s var(--ease) .15s backwards}
+.say .en{text-transform:uppercase;font-size:var(--h1);font-weight:700;line-height:1.1;letter-spacing:-.035em;animation:rise 1.2s var(--ease) .15s backwards}
 .say .ko{margin-top:.55em;font-size:clamp(18px,1.88vw,34px);font-weight:500;line-height:1.5;letter-spacing:-.035em;animation:rise 1.2s var(--ease) .35s backwards}
 @keyframes rise{from{opacity:0;translate:0 26px}}
 @keyframes fade{from{opacity:0}}
@@ -119,77 +120,104 @@ main{padding-top:var(--top)}
 .cases{display:grid;grid-template-columns:1fr 1fr;gap:clamp(46px,5vw,86px) clamp(28px,3.6vw,60px)}
 .case{position:relative}
 .ph{overflow:hidden;aspect-ratio:17/11}
-.ph img{height:100%;transition:scale 1.4s var(--ease)}
+.ph img{height:100%}
 .case figure{position:absolute;right:0;top:0;width:31%;border:solid #fff;border-width:0 0 8px 8px}
 .case figure img{aspect-ratio:4/3}
 .case .chip{position:absolute;left:0;top:0}
 .case .tx{position:relative;margin:clamp(-74px,-4.4vw,-42px) 0 0 clamp(20px,3.3vw,56px);padding:clamp(24px,2.2vw,38px) clamp(22px,2.5vw,44px) clamp(22px,2vw,34px);background:#fff;box-shadow:0 14px 38px rgb(22 34 56/.1)}
 .case h3{margin:2px 0 8px;font-size:clamp(22px,2vw,33px);line-height:1.36}
+.case .tx::before{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--pl);scale:0 1;transform-origin:0 50%;transition:scale .55s var(--soft)}
 .case .more{margin-top:12px}
 .case .more::after{content:"";position:absolute;inset:0;z-index:1}
 .place{display:flex;flex-wrap:wrap;justify-content:center;margin-top:clamp(44px,5vw,84px)}
 .place a{padding:8px clamp(20px,2.8vw,48px);color:var(--ink);font-size:clamp(17px,1.32vw,21px)}
 .place a+a{border-left:1px solid var(--line)}
 
-/* 시공 분야: 세로 사진 여덟, 올리면 넓어진다. 이름은 사진 밑 흰 바탕에 */
+/* 시공 분야: 세로 사진 여덟. PC에서는 늘 한 칸이 넓게 열려 있고 마우스를 올린 칸으로 옮겨 간다(자리는 c.js가 정한다). 이름은 사진 밑 흰 바탕에 */
 #work{padding-top:var(--gap)}
 .fan{--h:clamp(380px,36vw,640px);display:flex;gap:clamp(6px,.7vw,12px)}
-.fan li{flex:1;transition:flex .8s var(--ease)}
+.fan li{flex:1}
 .fan a{display:block}
 .im{display:block;position:relative;height:var(--h);overflow:hidden}
-.fan img{position:absolute;left:50%;top:0;height:100%;width:max(100%,calc(var(--h)*.6667));max-width:none;translate:calc(var(--x)*-1);transition:translate .8s var(--ease)}
+.fan img{position:absolute;inset:0;height:100%;object-position:var(--x) 50%}
 .nm{display:block;padding-top:18px;overflow:hidden}
-.nm b{display:block;white-space:nowrap;font-size:clamp(17px,1.36vw,22px);line-height:1.5;transition:color .3s}
-.nm .en{display:block;white-space:nowrap;color:var(--pt);font-size:clamp(15px,1.1vw,17.5px);line-height:1.5}
+.nm b{display:block;white-space:nowrap;font-size:clamp(17px,1.28vw,20.5px);line-height:1.5;transition:color .4s}
+.nm .en{display:block;white-space:nowrap;color:var(--pt);font-size:clamp(13.5px,.9vw,15px);font-weight:600;line-height:1.7}
 .nm .en+span{display:block;margin-top:4px;line-height:1.6}
-@media (hover:hover) and (min-width:1121px){
- .nm .en+span{opacity:0;white-space:nowrap;transition:opacity .4s}
- .fan li:hover,.fan li:focus-within{flex:2.3}
- .fan li:hover img,.fan li:focus-within img{translate:-50%}
- .fan li:hover .en+span,.fan li:focus-within .en+span{opacity:1}
- .fan li:hover b{color:var(--pt)}
+@media (min-width:1121px){
+ .fan.go{display:grid;overflow:hidden}
+ .go li{grid-area:1/1;justify-self:start;width:calc(var(--W) + var(--gp));padding-left:var(--gp);margin-left:calc(var(--gp)*-1);background:#fff;transition:transform .62s var(--soft);will-change:transform}
+ .go img{inset:0 auto 0 0;width:var(--iw);transition:transform .62s var(--soft);will-change:transform}
+ .fan.cut *{transition:none!important}
+ .go a:focus-visible{outline-offset:-3px}
+ .go .en+span{white-space:nowrap;opacity:0;transition:opacity .25s}
+ .go .on .en+span{opacity:1;transition:opacity .5s .22s}
+ .go .on b{color:var(--pt)}
+}
+@media (min-width:1121px) and (max-width:1439px){
+ .go .en{opacity:0;transition:opacity .25s}
+ .go .on .en{opacity:1;transition:opacity .5s .22s}
 }
 .etc{margin-top:clamp(12px,1.4vw,22px);padding-top:22px}
 .etc b{margin-right:18px}
 
-/* 시공 전후: 머리 밑을 꽉 채운 계단이 스크롤에 따라 바뀐다 */
+/* 시공 전후: 전에서 후로 저절로 바뀐다. Before · After를 누르면 그쪽에 멈춘다(c.js). --x는 '후' 사진이 왼쪽부터 드러난 만큼 */
 #before{padding-top:var(--gap)}
-.wipe{height:230vh;height:230svh}
-.pin{--x:100%;position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100svh - var(--top));max-height:1400px;overflow:hidden}
-html:not(.js) .wipe{height:auto}
-html:not(.js) .pin{--x:50%;position:relative;top:0}
-.aft img{clip-path:inset(0 0 0 var(--x))}
-.pin i{font-style:normal;position:absolute;z-index:2;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
-.pin i::after{content:"";position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M27 23l-9 9 9 9M37 23l9 9-9 9' fill='none' stroke='%23151b27' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.pin .chip{position:absolute;top:24px;right:16px;padding:9px 18px;font-size:17px}
-.pin .chip.o{right:auto;left:16px}
-.pin input{position:absolute;inset:0;z-index:4;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
-.pin:has(input:focus-visible)::before{content:"";position:absolute;inset:0;z-index:5;border:4px solid var(--pt);pointer-events:none}
-.pairs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,4vw,64px) clamp(28px,3.6vw,60px);padding-top:clamp(28px,3.6vw,60px)}
-.pairs button{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:3px;width:100%;overflow:hidden}
-.pairs img{aspect-ratio:.86;transition:scale 1.2s var(--ease)}
-.pairs .chip{position:absolute;left:0;top:0}
-.pairs .chip.o{left:calc(50% + 1.5px)}
-.pairs svg{position:absolute;right:14px;bottom:14px;width:46px;height:46px;padding:12px;border-radius:50%;background:#fff;color:var(--ink);transition:background .3s,color .3s}
-.pairs figcaption{padding-top:16px;color:var(--ink);font-size:clamp(18px,1.4vw,22px);font-weight:500;line-height:1.5}
+.ba{--x:50%;position:relative;transition:--x var(--sweep,1.6s) var(--soft)}
+.js .ba,.ba.pre{--x:0%}
+.ba.to{--x:100%}
+.ba.cut,.ba.cut *{transition:none!important}
+.pic{display:block;position:relative;width:100%;overflow:hidden}
+.pic img{position:absolute;inset:0;height:100%}
+.aft{position:absolute;inset:0;display:block;clip-path:inset(0 calc(100% - var(--x)) 0 0);transition:opacity .8s ease-in-out}
+.out .aft{opacity:0}
+.ln{position:absolute;inset:0;border-left:2px solid #fff;margin-left:-1px;translate:var(--x) 0;pointer-events:none}
+.js .ln{opacity:0}
+.js .to .ln{animation:line var(--sweep,1.6s) linear}
+@keyframes line{0%,100%{opacity:0}10%,90%{opacity:1}}
+.sw{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,.8vw,14px)}
+.sw button{position:relative;display:flex;align-items:baseline;gap:.5em;padding:14px 0 10px;text-align:left;line-height:1.4;transition:color .4s}
+.sw button::before,.sw i{content:"";position:absolute;inset:0 0 auto;height:2px;background:#d6dae0}
+.sw i{background:var(--pl);scale:0 1;transform-origin:0 50%}
+.sw .on i{animation:fill var(--t,3s) linear forwards}
+.lock .sw .on i,html:not(.js) .sw .on i{animation:none;scale:1 1}
+.sw .on{color:var(--ink)}
+.wide .pic{height:calc(100vh - var(--top));height:calc(100svh - var(--top));max-height:1300px;min-height:480px;background:#59606a}
+.wide .pic::after{content:"";position:absolute;inset:auto 0 0;height:36%;background:linear-gradient(rgb(12 20 34/0),rgb(12 20 34/.74))}
+.wide .sw{position:absolute;inset:auto 0 clamp(20px,3.4vh,40px);margin-inline:auto}
+.wide .sw button{padding:18px 0 10px;color:rgb(255 255 255/.8);font-size:clamp(17px,1.25vw,21px);font-weight:500}
+.wide .sw .on{color:#fff}
+.wide .sw .en{font-size:clamp(29px,2.7vw,46px);line-height:1.2;letter-spacing:-.045em}
+.wide .sw button::before{background:rgb(255 255 255/.42)}
+.wide .sw i{background:#fff}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,1.9vw,34px);padding-top:clamp(28px,3.6vw,60px)}
+.four .pic{aspect-ratio:.82}
+.four svg{position:absolute;right:10px;top:10px;width:26px;height:26px;color:#fff;stroke-width:1.5;filter:drop-shadow(0 0 3px rgb(12 20 34/.55))}
+.four .sw{color:#6a707a;font-size:clamp(15px,1vw,16.5px);font-weight:500}
+.four p{margin-top:8px;color:var(--ink);font-size:clamp(17.5px,1.3vw,21px);font-weight:500;line-height:1.5}
 
-/* 난간 세우는 순서: 옅은 바탕에 사진이 옆으로 이어진다 */
-#steps{display:grid;grid-template-columns:minmax(0,33fr) minmax(0,67fr);align-items:center;gap:clamp(36px,5vw,92px);margin-top:var(--gap);padding-block:clamp(72px,7.4vw,128px);padding-left:max(var(--g),calc((100vw - var(--w))/2));background:var(--pale);overflow:hidden}
-#steps h2 .en,.side h2 .en,.two h2 .en,#blog h2 .en{display:block;margin:0}
-#steps h2+p{margin-top:20px}
-#steps dl{margin:28px 0 26px;border-top:1px solid var(--ink)}
-#steps dl div{display:grid;grid-template-columns:clamp(92px,8vw,128px) 1fr;padding:12px 0;border-bottom:1px solid #d9dde3}
-.reel ol{display:flex;gap:clamp(12px,1.4vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-right:var(--g)}
-.reel ol::-webkit-scrollbar{display:none}
-.reel li{flex:0 0 clamp(260px,27vw,470px);scroll-snap-align:start}
-.reel img{aspect-ratio:4/5}
-.reel p{display:flex;gap:12px;padding-top:16px;color:var(--ink);font-size:clamp(17px,1.28vw,21px);font-weight:500;line-height:1.5}
-.reel .en{color:var(--pt)}
-.reel .ctl{display:flex;align-items:center;gap:10px;margin:26px var(--g) 0 0}
-.ctl button{display:grid;place-items:center;width:52px;height:52px;border:1px solid #b9c1cc;border-radius:50%;color:var(--ink);transition:background .3s,color .3s,opacity .3s}
-.ctl button:disabled{opacity:.35;pointer-events:none}
-.ctl i{position:relative;flex:1;height:2px;margin-left:10px;background:#d3d9e1}
-.ctl i::after{content:"";position:absolute;inset:0;background:var(--pl);transform-origin:0 50%;scale:var(--p,.143) 1;transition:scale .4s var(--ease)}
+/* 시공 과정: 제목은 왼쪽 위, 사진은 화면 폭을 다 채우고 한 장씩 저절로 넘어간다(c.js가 앞뒤로 한 벌씩 더 붙여 끝없이 잇는다) */
+#steps{margin-top:var(--gap);padding-block:clamp(64px,6.4vw,112px) clamp(56px,5.6vw,100px);background:var(--pale);overflow:hidden}
+#steps .hd{display:flex;align-items:center;justify-content:space-between;gap:40px;margin-bottom:clamp(28px,2.9vw,50px);text-align:left}
+.side h2 .en,.two h2 .en,#blog h2 .en{display:block;margin:0}
+.flow{--sw:24vw;--sg:clamp(10px,1.05vw,20px);--k:0;--dx:0px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.flow ol{display:flex;gap:var(--sg);padding-left:max(var(--g),calc((100vw - var(--w))/2));overflow-x:auto}
+.js .flow ol{width:max-content;overflow:visible;transform:translate3d(calc((var(--n,0) + var(--k))*-1*(var(--sw) + var(--sg)) + var(--dx)),0,0);transition:transform .95s var(--soft);will-change:transform}
+.js .flow.cut ol{transition:none}
+.flow.drag{cursor:grabbing}
+.flow li{flex:0 0 var(--sw)}
+.flow img{aspect-ratio:4/5;-webkit-user-drag:none}
+.flow p{display:flex;gap:12px;padding-top:16px;color:#6a707a;font-size:clamp(16.5px,1.2vw,20px);font-weight:500;line-height:1.5;transition:color .6s}
+.flow .en{color:inherit;font-weight:inherit;transition:color .6s}
+.js .flow .on p,html:not(.js) .flow p{color:var(--ink)}
+.flow .on .en{color:var(--pt)}
+.seg{display:flex;align-items:center;gap:8px;flex:0 1 460px}
+.seg button{position:relative;flex:1;height:44px}
+.seg button:not(.pause)::before,.seg i{content:"";position:absolute;inset:21px 0 auto;height:2px;background:#c9ced6;transition:background .3s}
+.seg i{background:var(--pl);scale:0 1;transform-origin:0 50%}
+.seg [aria-current] i{animation:fill var(--t,3.6s) linear forwards}
+.held .seg [aria-current] i{animation:none;scale:1 1}
+.seg .pause{display:grid;place-items:center;flex:0 0 44px;margin-right:-12px;color:var(--ink)}
 
 /* 마감 전에 찍어 둔 속 */
 #inside{padding-top:var(--gap)}
@@ -212,13 +240,13 @@ html:not(.js) .pin{--x:50%;position:relative;top:0}
 
 /* 현장 작업: 고르면 사진이 바뀐다 */
 #field{padding-top:var(--gap)}
-.box{display:grid;grid-template-columns:61fr 39fr;min-height:clamp(460px,43vw,720px);background:var(--dark);color:#c3ccda}
+.box{display:grid;grid-template-columns:61fr 39fr;min-height:clamp(460px,43vw,720px);background:var(--dark);color:#b3bcc9}
 .stage{position:relative;overflow:hidden}
 .stage img{object-position:var(--at,50%) 50%}
 .side{display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,4vw,68px) clamp(28px,4vw,68px)}
 .side h2{color:#fff}
 .side h2 .en{color:var(--pt2)}
-.side h2+p{margin-top:14px}
+.side h2+p{margin-top:14px;color:#e3e7ed}
 .picks{margin-top:clamp(22px,2.4vw,40px);border-top:1px solid rgb(255 255 255/.22)}
 .picks button{position:relative;display:flex;align-items:baseline;justify-content:space-between;gap:16px;width:100%;padding:15px 0;border-bottom:1px solid rgb(255 255 255/.22);text-align:left;transition:color .3s,padding .45s var(--ease)}
 .picks b{color:inherit;font-size:clamp(19px,1.5vw,25px);line-height:1.4}
@@ -236,7 +264,7 @@ html:not(.js) .pin{--x:50%;position:relative;top:0}
 #blog li b{padding:10px 0;color:inherit;line-height:1.45}
 #blog li a{color:var(--ink)}
 #blog li a:hover{color:var(--pt)}
-#blog time{color:var(--pt);font-size:17px}
+#blog time{color:var(--pt);font-size:16px}
 
 /* 사진 견적 */
 #photo{margin-top:var(--gap);padding-block:clamp(76px,8vw,140px) clamp(56px,5.6vw,96px);background:var(--pale)}
@@ -249,7 +277,7 @@ html:not(.js) .pin{--x:50%;position:relative;top:0}
 .sms{display:flex;flex-direction:column;justify-content:center;aspect-ratio:1.18;margin-bottom:24px;background:var(--dark);color:#fff;line-height:1.8}
 .sms span{margin-bottom:10px;color:var(--pt2);font-weight:500}
 .call{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px 40px;margin-top:clamp(34px,3.6vw,60px)}
-.call .num{font-size:clamp(34px,4.7vw,78px);line-height:1.2;transition:color .3s}
+.call .num{font-size:clamp(34px,4.5vw,74px);line-height:1.2;letter-spacing:-.045em;transition:color .3s}
 .call .num:hover{color:var(--pt)}
 .call .btn{min-height:70px;padding-inline:clamp(28px,3.4vw,58px)}
 
@@ -271,7 +299,7 @@ html:not(.js) .pin{--x:50%;position:relative;top:0}
 .foot{background:var(--dark);color:var(--foot)}
 .foot .in{display:grid;grid-template-columns:auto auto 1fr;gap:0 clamp(30px,6vw,110px);align-items:start;padding-block:clamp(44px,4.4vw,72px) 48px}
 .foot strong{display:block;color:#fff;font-size:27px;font-weight:700;line-height:1.45;letter-spacing:-.045em}
-.foot .num{color:#fff;font-size:30px;line-height:1.35}
+.foot .num{color:#fff;font-size:28px;line-height:1.45;letter-spacing:-.035em}
 .foot nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 26px;padding-top:4px;color:#fff}
 .foot nav a{padding:5px 0}
 .foot a:hover{color:var(--pt2)}
@@ -310,12 +338,13 @@ dialog::backdrop{background:rgb(12 20 34/.84)}
 /* 올렸을 때 바뀌는 것은 마우스가 있는 기기에서만(손가락은 누른 뒤에도 색이 남는다) */
 @media (hover:hover){
  .btn:hover{background:var(--dark);color:#fff}
- .ctl button:hover{background:var(--ink);color:#fff}
- .pairs button:hover svg{background:var(--pf);color:var(--pc)}
  .dock .m:hover{background:var(--dark);color:#fff}
  .up:hover{background:var(--pf);color:var(--pc)}
- .pairs button:hover img{scale:1.03}
- .case:hover .ph img{scale:1.04}
+ .case:hover .tx::before{scale:1 1}
+ .sw button:hover{color:var(--ink)}
+ .wide .sw button:hover{color:#fff}
+ .four svg{opacity:0;transition:opacity .4s}
+ .four .pic:hover svg,.four .pic:focus-visible svg{opacity:1}
 }
 @media (max-width:1120px){
  :root{--g:clamp(20px,4.6vw,52px);--top:72px}
@@ -329,15 +358,14 @@ dialog::backdrop{background:rgb(12 20 34/.84)}
  .open{overflow:hidden}
  .menu nav{position:fixed;inset:0;z-index:-1;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;padding:90px var(--g) 100px;background:#fff;overflow:auto;animation:fade .3s}
  .menu nav a{padding:10px 0;font-size:clamp(25px,6.4vw,33px);font-weight:700;line-height:1.4;letter-spacing:-.045em}
- .menu nav .num{margin-top:20px;color:var(--pt);font-size:clamp(28px,7.4vw,38px);font-weight:400;letter-spacing:0}
+ .menu nav .num{margin-top:20px;color:var(--pt);font-size:clamp(27px,7.1vw,37px);font-weight:600;letter-spacing:-.035em}
  .solid .top:has(.menu[open]){box-shadow:none}
  .fan{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 12px}
  .im{height:auto;aspect-ratio:.78}
- .fan img{left:0;width:100%;translate:none}
  .nm{padding-top:12px}
- #steps{grid-template-columns:minmax(0,1fr)}
- #steps .tx{padding-right:var(--g)}
- .reel li{flex-basis:clamp(240px,36vw,400px)}
+ .flow{--sw:36vw}
+ .wide .pic{height:min(100vw,calc(100svh - var(--top) - 62px))}
+ .four{grid-template-columns:1fr 1fr;gap:34px 18px}
  .foot .in{grid-template-columns:1fr auto;padding-bottom:calc(104px + env(safe-area-inset-bottom))}
  .foot nav{grid-column:1/-1;justify-content:flex-start;padding-top:22px}
  .foot nav a{padding:9px 0}
@@ -380,14 +408,18 @@ dialog::backdrop{background:rgb(12 20 34/.84)}
  .fan{grid-template-columns:1fr 1fr}
  .im{aspect-ratio:.86}
  .etc b{display:block}
- .wipe{height:200vh;height:200svh}
- .pin .chip{top:14px;right:12px;padding:7px 13px;font-size:15px}
- .pin .chip.o{left:12px}
- .pin i::after{width:52px;height:52px;margin:-26px}
- .pairs{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:28px}
- .pairs svg{right:10px;bottom:10px;width:40px;height:40px;padding:10px}
- .pairs figcaption{padding-top:12px}
- .reel li{flex-basis:76vw}
+ .wide .pic{height:min(150vw,calc(100svh - var(--top) - 62px))}
+ .wide .sw{bottom:14px}
+ .wide .sw button{flex-wrap:wrap;gap:0 9px;padding:14px 0 6px;font-size:16px}
+ .wide .sw .en{font-size:clamp(26px,7.2vw,38px)}
+ .four{gap:26px 12px;padding-top:26px}
+ .four .sw{gap:6px;font-size:15px}
+ .four .sw button{padding:14px 0 9px}
+ .four .sw button>span:not(.en){display:none}
+ .four p{margin-top:4px;font-size:17px;line-height:1.45}
+ .flow{--sw:74vw;--sg:12px}
+ #steps .hd{flex-wrap:wrap;gap:12px 24px;margin-bottom:22px}
+ .seg{flex:1 0 100%;gap:6px}
  .tabs{justify-content:flex-start;gap:24px;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);overflow-x:auto;scrollbar-width:none}
  .tabs button{padding:12px 0 15px}
  .pane{display:block}
@@ -423,7 +455,7 @@ dialog::backdrop{background:rgb(12 20 34/.84)}
  .zh h3{font-size:19px}
 }
 @media (max-width:350px){.cap{font-size:15px}.cap .en{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,::before,::after{transition:none!important;animation:none!important}.wipe{height:auto}.pin{--x:50%;position:relative;top:0}}
+
 </style>
 </head>
 <body id="top">
@@ -505,36 +537,39 @@ dialog::backdrop{background:rgb(12 20 34/.84)}
 
 <section id="before">
  <div class="hd in rv"><h2>시공 전후<span class="en" lang="en">Before &amp; After</span></h2><p>노후 철계단을 합성데크로 마감했습니다.</p></div>
- <div class="wipe"><div class="pin">
-  <picture><source media="(max-width:760px)" srcset="img/4-a-m.webp" width="1080" height="1920"><img loading="lazy" src="img/4-a.webp" alt="타일이 깨지고 녹이 슨 철계단" width="2400" height="1350"></picture><picture class="aft"><source media="(max-width:760px)" srcset="img/4-b-m.webp" width="1080" height="1920"><img loading="lazy" src="img/4-b.webp" alt="같은 계단에 회색 합성데크를 덮은 모습" width="2400" height="1350"></picture>
-  <i><span class="chip">시공 전</span><span class="chip o">시공 후</span></i>
-  <input type="range" min="0" max="100" value="50" aria-label="옆으로 밀어 시공 전과 후 비교">
- </div></div>
- <div class="in pairs">
-  <figure><button type="button" aria-label="옥상 합성데크 교체 전후 크게 보기"><img loading="lazy" src="img/roof-1.webp" alt="널이 벌어지고 꺼진 옥상 데크" width="1200" height="1416"><img loading="lazy" src="img/roof-2.webp" srcset="img/roof-2-s.webp 1080w, img/roof-2.webp 1800w" sizes="(max-width:760px) 360px, 100vw" alt="합성데크로 새로 깐 옥상 바닥" width="1800" height="1964"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>옥상 합성데크 교체</figcaption></figure>
-  <figure><button type="button" aria-label="출입구 자바라 홀딩도어 설치 전후 크게 보기"><img loading="lazy" src="img/door-1.webp" alt="문이 없어 안이 다 보이는 출입구" width="1200" height="1280"><img loading="lazy" src="img/door-2.webp" alt="출입구에 단 자바라 홀딩도어" width="1200" height="1328"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>출입구 자바라 홀딩도어 설치</figcaption></figure>
-  <figure><button type="button" aria-label="바닥 데코타일 교체 전후 크게 보기"><img loading="lazy" src="img/h-floor-1.webp" alt="낡고 들뜬 바닥 데코타일" width="900" height="1125"><img loading="lazy" src="img/h-floor-2.webp" alt="새 데코타일을 깐 바닥" width="900" height="1125"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>바닥 데코타일 교체</figcaption></figure>
-  <figure><button type="button" aria-label="철계단 철문 제작·설치 전후 크게 보기"><img loading="lazy" src="img/gate-1.webp" alt="난간 옆이 트여 있는 철계단" width="900" height="1200"><img loading="lazy" src="img/gate-2.webp" alt="난간과 벽 사이를 막은 검은 철문" width="900" height="1200"><span class="chip">시공 전</span><span class="chip o">시공 후</span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><figcaption>철계단 철문 제작·설치</figcaption></figure>
+ <div class="ba wide">
+  <div class="pic"><picture><source media="(max-width:760px)" srcset="img/4-a-m.webp" width="1080" height="1920"><img loading="lazy" src="img/4-a.webp" alt="타일이 깨지고 녹이 슨 철계단" width="2400" height="1350"></picture><picture class="aft"><source media="(max-width:760px)" srcset="img/4-b-m.webp" width="1080" height="1920"><img loading="lazy" src="img/4-b.webp" alt="같은 계단에 회색 합성데크를 덮은 모습" width="2400" height="1350"></picture><span class="ln"></span></div>
+  <div class="sw in" role="group" aria-label="철계단 합성데크 마감: 누르면 그 사진에 멈춤"><button type="button" aria-pressed="false"><span class="en" lang="en">Before</span><span>시공 전</span><i></i></button><button type="button" aria-pressed="false"><span class="en" lang="en">After</span><span>시공 후</span><i></i></button></div>
  </div>
+ <ul class="in four">
+  <li class="ba"><button type="button" class="pic" aria-label="옥상 합성데크 교체 전후 크게 보기"><img loading="lazy" src="img/roof-1.webp" alt="널이 벌어지고 꺼진 옥상 데크" width="1200" height="1416"><span class="aft"><img loading="lazy" src="img/roof-2.webp" srcset="img/roof-2-s.webp 1080w, img/roof-2.webp 1800w" sizes="(max-width:760px) 360px, 100vw" alt="합성데크로 새로 깐 옥상 바닥" width="1800" height="1964"></span><span class="ln"></span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="sw" role="group" aria-label="옥상 합성데크 교체: 누르면 그 사진에 멈춤"><button type="button" aria-pressed="false"><span class="en" lang="en">Before</span><span>시공 전</span><i></i></button><button type="button" aria-pressed="false"><span class="en" lang="en">After</span><span>시공 후</span><i></i></button></div><p>옥상 합성데크 교체</p></li>
+  <li class="ba"><button type="button" class="pic" aria-label="출입구 자바라 홀딩도어 설치 전후 크게 보기"><img loading="lazy" src="img/door-1.webp" alt="문이 없어 안이 다 보이는 출입구" width="1200" height="1280"><span class="aft"><img loading="lazy" src="img/door-2.webp" alt="출입구에 단 자바라 홀딩도어" width="1200" height="1328"></span><span class="ln"></span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="sw" role="group" aria-label="출입구 자바라 홀딩도어 설치: 누르면 그 사진에 멈춤"><button type="button" aria-pressed="false"><span class="en" lang="en">Before</span><span>시공 전</span><i></i></button><button type="button" aria-pressed="false"><span class="en" lang="en">After</span><span>시공 후</span><i></i></button></div><p>출입구 자바라 홀딩도어 설치</p></li>
+  <li class="ba"><button type="button" class="pic" aria-label="바닥 데코타일 교체 전후 크게 보기"><img loading="lazy" src="img/h-floor-1.webp" alt="낡고 들뜬 바닥 데코타일" width="900" height="1125"><span class="aft"><img loading="lazy" src="img/h-floor-2.webp" alt="새 데코타일을 깐 바닥" width="900" height="1125"></span><span class="ln"></span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="sw" role="group" aria-label="바닥 데코타일 교체: 누르면 그 사진에 멈춤"><button type="button" aria-pressed="false"><span class="en" lang="en">Before</span><span>시공 전</span><i></i></button><button type="button" aria-pressed="false"><span class="en" lang="en">After</span><span>시공 후</span><i></i></button></div><p>바닥 데코타일 교체</p></li>
+  <li class="ba"><button type="button" class="pic" aria-label="철계단 철문 제작·설치 전후 크게 보기"><img loading="lazy" src="img/gate-1.webp" alt="난간 옆이 트여 있는 철계단" width="900" height="1200"><span class="aft"><img loading="lazy" src="img/gate-2.webp" alt="난간과 벽 사이를 막은 검은 철문" width="900" height="1200"></span><span class="ln"></span><svg class="i-plus" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="sw" role="group" aria-label="철계단 철문 제작·설치: 누르면 그 사진에 멈춤"><button type="button" aria-pressed="false"><span class="en" lang="en">Before</span><span>시공 전</span><i></i></button><button type="button" aria-pressed="false"><span class="en" lang="en">After</span><span>시공 후</span><i></i></button></div><p>철계단 철문 제작·설치</p></li>
+ </ul>
 </section>
 
 <section id="steps">
- <div class="tx rv"><h2>시공 과정<span class="en" lang="en">Process</span></h2>
-  <p>벽에 달 수 없는 난간은 바닥에 세웁니다. 구간마다 벽 높이가 다른 골목 계단이라, 디딤판에 기둥을 고정하고 스테인리스 손잡이를 이었습니다.</p>
-  <dl><div><dt>기둥 고정</dt><dd>원형 받침판, 앵커 볼트</dd></div><div><dt>수직 확인</dt><dd>수평자</dd></div><div><dt>연결</dt><dd>볼 이음, 용접</dd></div><div><dt>이음부 마감</dt><dd>그라인더</dd></div></dl>
-  <a class="more" href="https://blog.naver.com/PostSearchList.naver?blogId=asxz456&amp;searchText=%EB%82%9C%EA%B0%84" target="_blank" rel="noopener">난간 시공 사례<svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></a></div>
- <div class="reel">
-  <ol tabindex="0" aria-label="난간 시공 순서">
-  <li><img loading="lazy" src="img/5-1.webp" alt="난간이 없는 골목 계단" width="1000" height="1250"><p><span class="en" lang="en">01</span>시공 전</p></li>
+ <div class="hd in rv"><h2>시공 과정<span class="en" lang="en">Process</span></h2>
+  <div class="seg" role="group" aria-label="단계 고르기">
+  <button type="button" aria-label="01 난간 시공 전"><i></i></button>
+  <button type="button" aria-label="02 받침판·앵커 볼트로 기둥 고정"><i></i></button>
+  <button type="button" aria-label="03 수평자로 기둥 수직 확인"><i></i></button>
+  <button type="button" aria-label="04 기둥 하단 용접"><i></i></button>
+  <button type="button" aria-label="05 기둥 위 손잡이 설치"><i></i></button>
+  <button type="button" aria-label="06 이음부 그라인더 마감"><i></i></button>
+  <button type="button" aria-label="07 난간 시공 완료"><i></i></button>
+  <button type="button" class="pause" aria-label="자동 넘김 멈춤"><svg class="i-hold" aria-hidden="true"><use href="#i-hold"/></svg><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg></button>
+  </div></div>
+ <div class="flow"><ol>
+  <li><img loading="lazy" src="img/5-1.webp" alt="난간이 없는 골목 계단" width="1000" height="1250"><p><span class="en" lang="en">01</span>난간 시공 전</p></li>
   <li><img loading="lazy" src="img/5-2.webp" alt="앵커 볼트와 받침판을 놓고 망치로 기둥 밑을 고정하는 손" width="1000" height="1250"><p><span class="en" lang="en">02</span>받침판·앵커 볼트로 기둥 고정</p></li>
   <li><img loading="lazy" src="img/5-3.webp" alt="스테인리스 기둥에 수평자를 대고 보는 모습" width="1000" height="1250"><p><span class="en" lang="en">03</span>수평자로 기둥 수직 확인</p></li>
   <li><img loading="lazy" src="img/5-4.webp" alt="기둥 밑동을 용접하는 불꽃" width="1000" height="1250"><p><span class="en" lang="en">04</span>기둥 하단 용접</p></li>
   <li><img loading="lazy" src="img/5-5.webp" alt="계단에 앉아 기둥 위에 손잡이를 얹는 모습" width="1000" height="1250"><p><span class="en" lang="en">05</span>기둥 위 손잡이 설치</p></li>
   <li><img loading="lazy" src="img/5-6.webp" alt="둥근 이음부를 그라인더로 갈아 내는 모습" width="1000" height="1250"><p><span class="en" lang="en">06</span>이음부 그라인더 마감</p></li>
-  <li><img loading="lazy" src="img/5-7.webp" alt="계단 경사를 따라 이어진 스테인리스 난간" width="1000" height="1250"><p><span class="en" lang="en">07</span>시공 완료</p></li>
-  </ol>
-  <div class="ctl"><button type="button" class="prev" aria-label="이전 단계"><svg class="i-prev" aria-hidden="true"><use href="#i-prev"/></svg></button><button type="button" class="next" aria-label="다음 단계"><svg class="i-chev" aria-hidden="true"><use href="#i-chev"/></svg></button><i></i></div>
- </div>
+  <li><img loading="lazy" src="img/5-7.webp" alt="계단 경사를 따라 이어진 스테인리스 난간" width="1000" height="1250"><p><span class="en" lang="en">07</span>난간 시공 완료</p></li>
+ </ol></div>
 </section>
 
 <section id="inside" class="in">
@@ -657,26 +692,23 @@ dialog::backdrop{background:rgb(12 20 34/.84)}
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s),all=(s,r=document)=>[...r.querySelectorAll(s)];
-const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const hero=$('.hero'),wipe=$('.wipe'),pin=$('.pin'),range=$('input',pin);
-const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const root=document.documentElement;   // 윈도우 '애니메이션 효과'를 꺼 둔 PC에서도 똑같이 움직인다. 저절로 도는 칸에는 모두 멈추는 단추가 있다
+const hero=$('.hero'),lead=b=>{b.removeAttribute('aria-current');void b.offsetWidth;b.setAttribute('aria-current','true')}; // lead: 차오르는 선을 처음부터
 
 // 스크롤할 때마다 자리를 직접 잰다(IntersectionObserver는 링크 미리보기처럼 끼워 넣은 화면에서 자리를 잘못 잰다)
-// 1) 머리 아래 선 2) 메뉴에서 지금 칸 3) 맨 위로 단추 4) 떠오르기 5) 계단 전후 사진
-let wait=all('.rv'),byHand=false;
+// 1) 머리 아래 선 2) 메뉴에서 지금 칸 3) 맨 위로 단추 4) 떠오르기 5) 저절로 도는 칸은 화면에 들어왔을 때만 6) 가려 둔 사진은 세 화면 앞에서 미리 받기
+let wait=all('.rv'),far=[];const plays=[],watch=(el,f)=>plays.push({el,f,on:false});
 const nav=all('.top>.in>nav a[href^="#"]');
 const mark=()=>{
  const H=innerHeight,h=hero.getBoundingClientRect();
  root.classList.toggle('solid',scrollY>8);root.classList.toggle('past',h.bottom<H*.5);
  for(const n of nav){const r=$(n.hash).getBoundingClientRect(),on=r.top<=H*.45&&r.bottom>H*.45;if(on!==n.hasAttribute('aria-current'))on?n.setAttribute('aria-current','true'):n.removeAttribute('aria-current')}
+ far=far.filter(e=>{if(e.getBoundingClientRect().top>H*3)return true;all('img',e).forEach(i=>{i.loading='eager'});return false});
  wait=wait.filter(e=>{const r=e.getBoundingClientRect();if(r.top<H*.84){e.classList.add('on');return false}return true});
- const w=wipe.getBoundingClientRect(),run=w.height-pin.offsetHeight;
- if(w.bottom<0||w.top>H)byHand=false;
- if(run>40&&!byHand){const v=93-93*clamp(((parseFloat(getComputedStyle(pin).top)-w.top)/run-.08)/.72,0,1);pin.style.setProperty('--x',v+'%');range.value=v}
+ for(const p of plays){const r=p.el.getBoundingClientRect(),on=r.top<H*.72&&r.bottom>H*.28;if(on!=p.on){p.on=on;p.f(on)}}
 };
 let due=0;const soon=()=>{due||(due=requestAnimationFrame(()=>{due=0;mark()}))};
 addEventListener('scroll',soon,{passive:true,capture:true});addEventListener('resize',soon);addEventListener('load',mark);mark();
-range.addEventListener('input',()=>{byHand=true;pin.style.setProperty('--x',range.value+'%')});
 
 // 겹쳐 둔 사진 가운데 하나만 보이기
 const swap=(L,B,i,was)=>{
@@ -687,7 +719,7 @@ const swap=(L,B,i,was)=>{
 // 첫 화면: 6초마다 넘어간다. 멈춤 단추가 있고, 화면 밖이거나 글쇠로 고르는 동안에는 쉰다
 {
  const S=all('.s',hero),B=all('.bar button:not(.pause)',hero),btn=$('.pause',hero);
- let i=0,t=0,hold=calm,busy=false;
+ let i=0,t=0,hold=false,busy=false;
  const arm=()=>{clearTimeout(t);if(!hold&&!busy)t=setTimeout(()=>{hero.getBoundingClientRect().bottom>80&&!document.hidden?go(i+1):arm()},6000)};
  const go=k=>{const was=i;i=(k+S.length)%S.length;if(i!=was)swap(S,B,i,was);arm()};
  const show=()=>{hero.classList.toggle('held',hold);btn.setAttribute('aria-label',hold?'자동 넘김 켜기':'자동 넘김 멈춤')};
@@ -701,14 +733,70 @@ const swap=(L,B,i,was)=>{
  show();arm();
 }
 
-// 난간 세우는 순서: 옆으로 미는 줄
+// 시공 분야(PC): 늘 한 칸이 넓게 열려 있고, 마우스를 올린 칸으로 옮겨 간다. 칸은 겹쳐 두고 자리만 옮겨 글자와 사진이 떨리지 않는다
 {
- const box=$('.reel'),row=$('ol',box),prev=$('.prev',box),next=$('.next',box);
- const w=()=>row.children[1].offsetLeft-row.children[0].offsetLeft;
- const tick=()=>{const end=row.scrollWidth-row.clientWidth;box.style.setProperty('--p',clamp((row.scrollLeft+row.clientWidth)/row.scrollWidth,0,1));prev.disabled=row.scrollLeft<4;next.disabled=row.scrollLeft>end-4};
- prev.addEventListener('click',()=>row.scrollBy({left:-w(),behavior:calm?'auto':'smooth'}));
- next.addEventListener('click',()=>row.scrollBy({left:w(),behavior:calm?'auto':'smooth'}));
- row.addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);addEventListener('load',tick);tick();
+ const fan=$('.fan'),L=all('li',fan),wide=matchMedia('(min-width:1121px)');let k=0,t=0;
+ const lay=still=>{
+  fan.classList.toggle('go',wide.matches);if(!wide.matches)return;
+  if(still)fan.classList.add('cut');
+  const C=fan.clientWidth,h=$('.im',fan).offsetHeight,g=Math.round(C*.0085),W=Math.round(Math.min(C*.285,h*.66)),w=(C-W-g*7)/7,iw=Math.max(W,h*2/3);
+  for(const [n,v] of [['--W',W],['--gp',g],['--iw',iw]])fan.style.setProperty(n,v+'px');
+  L.forEach((l,i)=>{const on=i==k,x=parseFloat(l.style.getPropertyValue('--x'))/100;l.classList.toggle('on',on);
+   l.style.transform=`translateX(${Math.round(i*(w+g)+(i>k?W-w:0))}px)`;$('img',l).style.transform=`translateX(${-Math.round(on?(iw-W)/2:Math.min(iw-w,Math.max(0,iw*x-w/2)))}px)`});
+  if(still){void fan.offsetWidth;fan.classList.remove('cut')}
+ };
+ const open=i=>{clearTimeout(t);if(i!=k){k=i;lay()}};
+ L.forEach((l,i)=>{l.addEventListener('pointerenter',e=>{clearTimeout(t);if(e.pointerType=='mouse')t=setTimeout(open,90,i)});l.addEventListener('focusin',()=>open(i))});
+ fan.addEventListener('pointerleave',()=>clearTimeout(t));
+ addEventListener('resize',()=>lay(1));lay(1);
+}
+
+// 시공 전후: 화면에 들어오면 전에서 후로 저절로 바뀐다. Before · After를 누르면 그쪽에 멈추고, 한 번 더 누르면 다시 돈다. 화면을 벗어나면 처음으로 돌아간다
+{
+ const flip=(el,T,late=0)=>{                                   // T: 전에 머무는 때, 쓸고 지나가는 때, 후에 머무는 때(ms)
+  const B=all('.sw button',el);let t=0,q=0,side=0,lock=-1,seen=false;
+  const back=()=>{el.classList.add('cut','pre');el.classList.remove('to','out');void el.offsetWidth;el.classList.remove('cut')};
+  const show=k=>{
+   side=k;clearTimeout(q);B.forEach((b,i)=>b.classList.toggle('on',i==k));el.style.setProperty('--t',(k?T[1]+T[2]:T[0])+'ms');
+   if(k){el.classList.remove('out');el.classList.add('to')}
+   else if(el.classList.contains('to')){el.classList.add('out');q=setTimeout(back,800)}   // 후 사진이 옅어진 뒤 처음 자리로
+   else el.classList.add('pre');
+  };
+  const A=$('.aft img',el),turn=()=>{if(!side&&!A.complete)t=setTimeout(turn,150);else{show(1-side);next()}};   // 후 사진을 다 받은 뒤에 바꾼다
+  const next=()=>{clearTimeout(t);if(seen&&lock<0)t=setTimeout(turn,side?T[1]+T[2]:T[0])};
+  const pin=k=>{lock=k;el.classList.toggle('lock',k>=0);B.forEach((b,i)=>b.setAttribute('aria-pressed',i==k))};
+  B.forEach((b,i)=>b.addEventListener('click',()=>{pin(lock==i?-1:i);if(side!=i||!b.classList.contains('on'))show(i);next()}));
+  el.style.setProperty('--sweep',T[1]+'ms');
+  return on=>{seen=on;clearTimeout(t);if(on)t=setTimeout(()=>{show(0);next()},late);else{clearTimeout(q);pin(-1);back();side=0;B.forEach(b=>b.classList.remove('on'))}};
+ };
+ const wide=$('.ba.wide');watch(wide,flip(wide,[2500,1700,3600]));
+ const F=all('.four .ba').map((b,i)=>flip(b,[2700,1200,3700],i*170));watch($('.four'),on=>F.forEach(f=>f(on)));   // 넷은 왼쪽부터 물결처럼
+}
+
+// 시공 과정: 3.6초마다 한 장씩 왼쪽으로. 앞뒤로 한 벌씩 더 붙여 끝없이 이어지고, 끌거나 위쪽 막대를 눌러도 넘어간다
+{
+ const box=$('#steps'),flow=$('.flow'),ol=$('ol',flow),own=[...ol.children],n=own.length,B=all('.seg button:not(.pause)',box),btn=$('.pause',box);
+ const twin=()=>own.map(l=>{const c=l.cloneNode(true);c.setAttribute('aria-hidden','true');$('img',c).alt='';return c});ol.prepend(...twin());ol.append(...twin());flow.style.setProperty('--n',n);
+ const L=[...ol.children],mod=j=>(j%n+n)%n,step=()=>L[1].offsetLeft-L[0].offsetLeft;
+ let k=0,t=0,hold=false,seen=false,busy=false;
+ const still=f=>{flow.classList.add('cut');f();void ol.offsetWidth;flow.classList.remove('cut')};
+ const home=()=>{if(k!=mod(k))still(()=>{k=mod(k);flow.style.setProperty('--k',k)})};   // 덧붙인 벌에 들어갔으면 가운데 벌의 같은 자리로
+ const arm=()=>{clearTimeout(t);if(!hold&&!busy&&seen)t=setTimeout(()=>document.hidden?arm():go(k+1),3600)};
+ const go=j=>{k=j;flow.style.setProperty('--k',k);L.forEach((l,i)=>l.classList.toggle('on',i%n==mod(k)));B.forEach((b,i)=>i==mod(k)?lead(b):b.removeAttribute('aria-current'));arm()};
+ ol.addEventListener('transitionend',e=>{if(e.target==ol&&e.propertyName=='transform')home()});
+ B.forEach((b,i)=>b.addEventListener('click',()=>{home();go([i-n,i,i+n].reduce((a,c)=>Math.abs(c-k)<Math.abs(a-k)?c:a))}));                 // 가까운 쪽으로 돈다
+ const show=()=>{box.classList.toggle('held',hold);btn.setAttribute('aria-label',hold?'자동 넘김 켜기':'자동 넘김 멈춤')};
+ btn.addEventListener('click',()=>{hold=!hold;show();arm()});
+ box.addEventListener('focusin',e=>{busy=e.target.matches(':focus-visible')&&e.target!=btn;arm()});box.addEventListener('focusout',()=>{busy=false;arm()});
+ let x0=null,off=0,dx=0;                                        // 손가락이나 마우스로 끌기: 움직이던 자리에서 그대로 잡힌다
+ flow.addEventListener('pointerdown',e=>{if(!e.button){x0=e.clientX;dx=0}});
+ flow.addEventListener('pointermove',e=>{
+  if(x0===null)return;dx=e.clientX-x0;
+  if(!flow.classList.contains('drag')){if(Math.abs(dx)<5)return;home();off=new DOMMatrix(getComputedStyle(ol).transform).m41+(n+k)*step();clearTimeout(t);flow.classList.add('drag','cut');flow.setPointerCapture(e.pointerId)}
+  flow.style.setProperty('--dx',off+dx+'px')});
+ const drop=()=>{const d=x0!==null&&flow.classList.contains('drag');x0=null;if(!d)return;void ol.offsetWidth;flow.classList.remove('drag','cut');flow.style.setProperty('--dx','0px');go(k-(Math.abs(dx)>36?Math.sign(dx)*Math.max(1,Math.round(Math.abs(dx)/step())):0))};
+ flow.addEventListener('pointerup',drop);flow.addEventListener('pointercancel',drop);flow.addEventListener('dragstart',e=>e.preventDefault());
+ watch(flow,on=>{seen=on;on&&!hold?go(k):arm()});show();go(0);
 }
 
 // 현장 작업
@@ -720,7 +808,7 @@ const swap=(L,B,i,was)=>{
 // 마감 전에 남긴 내부 기록
 const tabs=all('[role=tab]'),pick=(k,f)=>tabs.forEach((t,i)=>{
  t.setAttribute('aria-selected',i==k);t.tabIndex=i==k?0:-1;$('#'+t.getAttribute('aria-controls')).hidden=i!=k;
- if(i==k&&f){t.focus({preventScroll:true});const b=t.parentNode;b.scrollTo({left:t.offsetLeft-b.offsetLeft-b.clientWidth/2+t.offsetWidth/2,behavior:calm?'auto':'smooth'})}});
+ if(i==k&&f){t.focus({preventScroll:true});const b=t.parentNode;b.scrollTo({left:t.offsetLeft-b.offsetLeft-b.clientWidth/2+t.offsetWidth/2,behavior:'smooth'})}});
 tabs.forEach((t,i)=>{
  t.addEventListener('click',()=>pick(i,1));
  t.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1,Home:-i,End:tabs.length-1-i}[e.key];if(d!==undefined){e.preventDefault();pick((i+d+tabs.length)%tabs.length,1)}});
@@ -728,11 +816,11 @@ tabs.forEach((t,i)=>{
 pick(0);
 
 // 시공 전후 크게 보기
-const zoom=$('#zoom'),P=all('.pairs button');let z=0;
+const zoom=$('#zoom'),P=all('.four .pic');let z=0;
 const big=k=>{
  z=(k+P.length)%P.length;const from=all('img',P[z]);
  all('.zb img',zoom).forEach((m,i)=>{m.src=from[i].src;m.alt=from[i].alt});
- $('h3',zoom).textContent=$('figcaption',P[z].parentNode).textContent;$('.no',zoom).textContent=`${z+1} / ${P.length}`;
+ $('h3',zoom).textContent=$('p',P[z].parentNode).textContent;$('.no',zoom).textContent=`${z+1} / ${P.length}`;
 };
 P.forEach((b,k)=>b.addEventListener('click',()=>{big(k);zoom.showModal()}));
 $('.prev',zoom).addEventListener('click',()=>big(z-1));$('.next',zoom).addEventListener('click',()=>big(z+1));
@@ -748,6 +836,7 @@ const menu=$('.menu');
 menu.addEventListener('toggle',()=>root.classList.toggle('open',menu.open));
 menu.addEventListener('click',e=>{if(e.target.closest('a'))menu.open=false});
 addEventListener('keydown',e=>{if(e.key=='Escape'&&menu.open){menu.open=false;$('summary',menu).focus()}});
+far=all('.ba.wide,.four,.flow');mark();
 }
 </script>
 </body>

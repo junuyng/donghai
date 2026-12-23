@@ -1,4 +1,4 @@
-Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -91,3 +91,6 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Manrope를 로마자와 숫자만 남겨 줄인 파일입니다(Manrope-latin-v4.woff2). 같은 조건(SIL Open Font License 1.1)으로 씁니다.
