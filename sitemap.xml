@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url><loc>https://donghai.co.kr/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://donghai.co.kr/about/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://donghai.co.kr/area/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/asphalt/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/cases/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/cases/2/</loc><lastmod>2026-12-29</lastmod></url>
@@ -88,6 +90,7 @@
 <url><loc>https://donghai.co.kr/cases/wooden-step-platform/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-before.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-after.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-1.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-2.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-3.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-4.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-5.webp</image:loc></image:image><image:image><image:loc>https://donghai.co.kr/cases/wooden-step-platform/wooden-step-platform-6.webp</image:loc></image:image></url>
 <url><loc>https://donghai.co.kr/deck/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/duct/</loc><lastmod>2026-12-29</lastmod></url>
+<url><loc>https://donghai.co.kr/estimate/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/fence/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/folding-door/</loc><lastmod>2026-12-29</lastmod></url>
 <url><loc>https://donghai.co.kr/marble/</loc><lastmod>2026-12-29</lastmod></url>
