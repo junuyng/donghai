@@ -1,6 +1,6 @@
-@font-face{font-family:Kr;src:url(kr350-947db9cb.woff2) format('woff2');font-weight:300 400;font-display:swap}
-@font-face{font-family:Kr;src:url(kr500-1d25a44d.woff2) format('woff2');font-weight:500 600;font-display:swap}
-@font-face{font-family:Kr;src:url(kr700-3c825b83.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Kr;src:url(kr350-5ccf29c3.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:Kr;src:url(kr500-a46afd29.woff2) format('woff2');font-weight:500 600;font-display:swap}
+@font-face{font-family:Kr;src:url(kr700-b34366d5.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:En;src:url(en.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
 @property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
 /* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 사진 톤에 맞춰 누른 것: --dark 남색 판(딱지 · 현장 작업 · 맨 아래) · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
@@ -671,6 +671,17 @@ main>.in[id],#compare,#intro{scroll-margin-top:calc(var(--top) - 20px)}
 .nb{white-space:nowrap}
 .fh~*,.gd~*{--gap:clamp(68px,7.2vw,122px)}
 .foot .fields{grid-column:1/-1;justify-content:flex-start;margin-top:22px}
+
+/* 현장별 견적 기준과 작성일 */
+.pair picture{display:block;height:100%}
+.job .quote dt{color:var(--pt)}
+.job .quote a{display:flex;gap:.35em;align-items:center;width:fit-content;margin-top:9px;padding-block:4px;color:var(--ink);font-weight:500;text-decoration:underline;text-underline-offset:.28em;text-decoration-color:#aebbc5}
+.job .quote a:hover,.posted a:hover{color:var(--pt)}
+.job .quote svg{width:15px;height:15px;flex:none}
+.posted{margin-top:28px;color:#536174;font-size:14px;line-height:1.8}
+.posted a{text-decoration:underline;text-underline-offset:3px}
+#cost{scroll-margin-top:80px}
+@media(max-width:760px){.job .quote{grid-template-columns:minmax(0,1fr);gap:6px}.job .quote a{min-height:42px}.posted{font-size:13px}}
 
 @media(max-width:760px){.first .hero{margin-bottom:3000px}}
 

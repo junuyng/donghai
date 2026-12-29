@@ -55,3 +55,21 @@ https://donghai.co.kr/ 에 올라가는 파일입니다.
 - [욕실·화장실 수리](https://donghai.co.kr/bathroom-repair/)
 - [싱크대 수리와 싱크볼 교체](https://donghai.co.kr/sink-repair/)
 - [출장 용접](https://donghai.co.kr/welding/)
+
+## 주요 시공 현장
+
+- [기존 덕트와 배출구를 남기고 옥상 시로코팬만 교체한 과정](https://donghai.co.kr/cases/rooftop-sirocco-fan-replacement/)
+- [식당 후드를 바꾸고 가까운 덕트만 새로 연결한 과정](https://donghai.co.kr/cases/restaurant-kitchen-hood-replacement/)
+- [드럼통을 옮기지 않고 공장 안에 펜스와 문 네 짝을 설치한 과정](https://donghai.co.kr/cases/factory-mesh-fence-gate/)
+- [차에 받힌 평철 난간 끝 한 칸만 잘라 고친 과정](https://donghai.co.kr/cases/factory-flat-bar-railing-repair/)
+- [빨래방 세탁기 받침에 ㄱ자 철물을 용접한 과정](https://donghai.co.kr/cases/laundry-machine-stand-welding/)
+- [계단 앞에 파인 구간만 아스콘으로 채운 과정](https://donghai.co.kr/cases/deck-side-asphalt-patching/)
+- [기존 나무 단을 남기고 마당에 합성데크를 설치한 과정](https://donghai.co.kr/cases/yard-composite-deck-installation/)
+- [휘고 빠진 합성데크 판 두 줄을 바꾼 과정](https://donghai.co.kr/cases/composite-deck-missing-board-repair/)
+- [주차 칸마다 카스토퍼 두 개를 나눠 설치한 과정](https://donghai.co.kr/cases/parking-wheel-stopper/)
+- [지하주차장 입구의 휜 볼라드를 교체하고 옛 구멍을 메운 과정](https://donghai.co.kr/cases/damaged-u-bollard-replacement/)
+- [흙 비탈에 철계단과 계단참, 난간을 설치한 과정](https://donghai.co.kr/cases/slope-steel-stairs-railing/)
+- [욕실 천장을 걷어 내고 SMC 판과 점검구를 설치한 과정](https://donghai.co.kr/cases/bathroom-ceiling-smc-replacement/)
+- [보일러실 지붕과 벽 사이의 낡은 실리콘을 교체한 과정](https://donghai.co.kr/cases/boiler-room-roof-silicone-caulking/)
+- [담 앞의 콘크리트 바닥을 그대로 두고 주차 네 칸을 나눈 과정](https://donghai.co.kr/cases/parking-line-painting/)
+- [커브길에 기초석을 묻고 반사경 지주를 세운 과정](https://donghai.co.kr/cases/road-safety-mirror/)
