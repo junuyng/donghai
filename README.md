@@ -5,6 +5,7 @@ https://donghai.co.kr/ 에 올라가는 파일입니다.
 동하이건설은 서울특별시 마포구에 있는 건물 보수·시설물 시공업체입니다. 서울·경기·인천을 비롯해 전국으로 출장해 집과 상가, 공장의 상한 곳을 고치고 필요한 시설을 새로 설치합니다.
 
 - [홈페이지](https://donghai.co.kr/)
+- [증상으로 찾기](https://donghai.co.kr/symptoms/)
 - [회사 소개](https://donghai.co.kr/about/)
 - [출장 지역](https://donghai.co.kr/area/)
 - [견적문의](https://donghai.co.kr/estimate/)
@@ -40,3 +41,5 @@ https://donghai.co.kr/ 에 올라가는 파일입니다.
 - [타일 보수와 교체](https://donghai.co.kr/tile-repair/)
 - [벽 구멍과 석고보드 벽 보수](https://donghai.co.kr/wall-repair/)
 - [천장 보수와 점검구 설치](https://donghai.co.kr/ceiling-repair/)
+- [안 닫히는 방문 수리](https://donghai.co.kr/door-repair/)
+- [변기 줄눈·욕실 실리콘 보수](https://donghai.co.kr/bathroom-caulking/)
