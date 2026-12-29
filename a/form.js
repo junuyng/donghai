@@ -44,7 +44,7 @@ f.addEventListener('submit',async e=>{
  try{
   await busy;const d=new FormData(f);d.delete('photo');pics.forEach((p,i)=>d.append('photo',p,`photo-${i+1}.jpg`));d.append('from',from());
   const r=await(await fetch(f.action,{method:'POST',body:d,signal:AbortSignal.timeout?.(6e4)})).json();if(!r.ok)throw r;
-  const n=at('tel').value,box=el('div',{className:'done',tabIndex:-1},el('p',{},'남겨 주신 ',el('span',{className:'num',textContent:n}),'로 연락드리겠습니다. 연락 시간은 오전 8시부터 밤 10시까지입니다.'),el('p',{},'급하시면 ',el('a',{className:'num',href:'tel:01020746138',textContent:TEL}),'로 전화 주세요.'));
+  const n=at('tel').value,box=el('div',{className:'done',tabIndex:-1},el('p',{},'남겨 주신 ',el('span',{className:'num',textContent:n}),'번으로 연락드리겠습니다. 연락 시간은 오전 8시부터 밤 10시까지입니다.'),el('p',{},'급하시면 ',el('a',{className:'num',href:'tel:01020746138',textContent:TEL}),'로 전화 주세요.'));
   const h=document.querySelector('#write h2');h.textContent='문의가 전달됐습니다';h.nextElementSibling.remove();
   f.replaceChildren(box);box.focus({preventScroll:true});document.getElementById('write').scrollIntoView();
  }catch(x){   // 적은 것은 그대로 두고, 휴대폰이면 적은 내용이 담긴 문자로 이어 준다
