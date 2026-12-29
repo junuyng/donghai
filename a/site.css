@@ -1,6 +1,6 @@
-@font-face{font-family:Kr;src:url(kr350-e69a4d0f.woff2) format('woff2');font-weight:300 400;font-display:swap}
-@font-face{font-family:Kr;src:url(kr500-dac28827.woff2) format('woff2');font-weight:500 600;font-display:swap}
-@font-face{font-family:Kr;src:url(kr700-ca1afa93.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Kr;src:url(kr350-e880f6e1.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:Kr;src:url(kr500-79e458f0.woff2) format('woff2');font-weight:500 600;font-display:swap}
+@font-face{font-family:Kr;src:url(kr700-4ed13744.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:En;src:url(en.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
 @property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
 /* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 사진 톤에 맞춰 누른 것: --dark 남색 판(딱지 · 현장 작업 · 맨 아래) · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
@@ -596,7 +596,7 @@ main>.in[id],#compare,#intro{scroll-margin-top:calc(var(--top) - 20px)}
 .turn img{aspect-ratio:4/5}
 .turn p{display:flex;gap:10px;padding-top:14px;color:var(--ink);font-weight:500;line-height:1.5}
 .turn .en{color:var(--pt)}
-.turn+.more,.tri+.more{margin-top:clamp(16px,1.8vw,30px)}
+.turn+.more,.tri+.more,.sign+.more{margin-top:clamp(16px,1.8vw,30px)}
 /* 이름과 내용 두 칸 */
 .cond{border-top:1px solid var(--ink)}
 .cond div{display:grid;grid-template-columns:clamp(120px,12vw,190px) 1fr;gap:0 20px;align-items:baseline;padding:17px 0;border-bottom:1px solid var(--line)}
