@@ -1,6 +1,6 @@
-@font-face{font-family:Kr;src:url(kr350-f3106fcb.woff2) format('woff2');font-weight:300 400;font-display:swap}
-@font-face{font-family:Kr;src:url(kr500-e3dbac03.woff2) format('woff2');font-weight:500 600;font-display:swap}
-@font-face{font-family:Kr;src:url(kr700-43e24a3f.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Kr;src:url(kr350-2f61df2e.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:Kr;src:url(kr500-02aef5f9.woff2) format('woff2');font-weight:500 600;font-display:swap}
+@font-face{font-family:Kr;src:url(kr700-8326b860.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:En;src:url(en.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
 @property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
 /* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 사진 톤에 맞춰 누른 것: --dark 남색 판(딱지 · 현장 작업 · 맨 아래) · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
