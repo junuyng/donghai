@@ -1,6 +1,6 @@
-@font-face{font-family:Kr;src:url(kr350-cdbeb8c2.woff2) format('woff2');font-weight:300 400;font-display:swap}
-@font-face{font-family:Kr;src:url(kr500-dcf5ec66.woff2) format('woff2');font-weight:500 600;font-display:swap}
-@font-face{font-family:Kr;src:url(kr700-7e3a80e9.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Kr;src:url(kr350-72e8af60.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:Kr;src:url(kr500-b3d3c569.woff2) format('woff2');font-weight:500 600;font-display:swap}
+@font-face{font-family:Kr;src:url(kr700-977efcdd.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:En;src:url(en.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
 @property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
 /* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 사진 톤에 맞춰 누른 것: --dark 남색 판(딱지 · 현장 작업 · 맨 아래) · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
@@ -666,3 +666,57 @@ main>.in[id],#compare,#intro{scroll-margin-top:calc(var(--top) - 20px)}
 .foot .fields{grid-column:1/-1;justify-content:flex-start;margin-top:22px}
 
 @media(max-width:760px){.first .hero{margin-bottom:3000px}}
+
+/* ───── 견적문의: 쓰는 칸(estimate/)과 거기로 가는 단추 ───── */
+.ways{display:flex;flex-wrap:wrap;gap:10px}
+#write+#photo.ph3{margin-top:0;padding-top:var(--gap)}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+#write>div p{margin-top:14px;max-width:400px}
+#write form{display:grid;grid-template-columns:1fr 1fr;gap:26px clamp(16px,1.8vw,30px);align-items:start}
+.f{display:block;min-width:0}
+.f>span{display:block;margin-bottom:9px;color:var(--ink);font-weight:500;line-height:1.5}
+.f small{margin-left:9px;color:#666c76;font-size:15px;font-weight:400}
+.f.w,#write .btn,#write .msg{grid-column:1/-1}
+.f>input,.f>select,.f>textarea{display:block;width:100%;height:58px;padding:0 16px;border:1px solid #a9b0bb;border-radius:0;background:#fff;color:var(--ink);font:400 var(--b)/1.6 Kr,sans-serif;letter-spacing:-.03em;-webkit-appearance:none;appearance:none}
+.f>textarea{height:auto;min-height:154px;padding-block:14px;resize:vertical}
+.f>select{padding-right:46px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23151b27' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7.500l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center}
+.f>:is(input,select,textarea):focus{border-color:var(--pt);outline:1px solid var(--pt);outline-offset:0}
+.f ::placeholder,.f>::placeholder{color:#6f7681;opacity:1}
+.pick{display:flex;position:relative;align-items:center;justify-content:center;gap:10px;height:58px;border:1px solid var(--ink);color:var(--ink);font-weight:500;cursor:pointer;transition:background .3s,color .3s}
+.pick svg{width:24px;height:24px;stroke-width:2.6}
+.pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.pick:focus-within{outline:3px solid var(--pt);outline-offset:3px}
+.pick.full{display:none}
+.th{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.th li{position:relative;aspect-ratio:1;margin-bottom:8px;background:var(--line)}
+.th img{width:100%;height:100%;object-fit:cover}
+.th button{display:grid;place-items:center;position:absolute;right:0;top:0;width:36px;height:36px;background:var(--dark);color:#fff}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.yes{padding-top:22px;border-top:1px solid var(--line)}
+.yes label{display:flex;align-items:center;gap:12px;color:var(--ink);font-weight:500;cursor:pointer}
+.yes input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--pf)}
+.yes p{margin-top:10px;font-size:15.5px;line-height:1.75}
+.yes a{color:var(--ink);text-decoration:underline;text-decoration-color:#b9bfc9;text-underline-offset:.28em;white-space:nowrap}
+#write .btn{justify-self:start;min-width:300px;min-height:66px}
+#write .btn[disabled]{background:#6a707a;cursor:default}
+.msg{color:var(--pt);font-weight:500}
+.msg:empty{display:none}
+.msg a{margin-left:6px;text-decoration:underline;text-underline-offset:.2em}
+.done{grid-column:1/-1;outline:0}
+.done p{color:var(--ink);font-size:clamp(17.5px,1.42vw,23px);line-height:1.7}
+.done p+p{margin-top:10px}
+.done .num{font-size:1.06em}
+@media (hover:hover){.btn.o:hover,.pick:hover{background:var(--dark);color:#fff}}
+@media (max-width:1120px){
+ .dock{grid-template-columns:1fr 1fr 1.3fr}
+ .dock .mj{border-left:1px solid #46536a}
+}
+@media (max-width:760px){
+ #write form{grid-template-columns:minmax(0,1fr);gap:22px}
+ #write .btn{width:100%}
+ .ways{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .ways .btn,.fh .call .ways .btn{padding-inline:8px}
+ .th{grid-template-columns:repeat(3,1fr)}
+}
+main>.two:last-child{padding-bottom:var(--gap)}
+html:not(.js) .w:has(.pick){display:none}   /* 자바스크립트가 꺼져 있으면 사진의 촬영 위치를 지울 수 없으니 사진 칸을 내지 않는다 */
