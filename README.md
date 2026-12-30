@@ -33,7 +33,7 @@ https://donghai.co.kr/ 에 올라가는 파일입니다.
 - [캐노피 설치와 보수](https://donghai.co.kr/canopy/)
 - [테라스 바람막이·렉산 벽 설치](https://donghai.co.kr/polycarbonate-wall/)
 - [주차 카스토퍼 설치와 교체](https://donghai.co.kr/wheel-stopper/)
-- [펜스·철문 설치와 제작](https://donghai.co.kr/fence/)
+- [메쉬펜스 시공과 철문 제작](https://donghai.co.kr/fence/)
 - [철문 제작과 설치](https://donghai.co.kr/steel-gate/)
 - [자바라·칸막이 설치](https://donghai.co.kr/folding-door/)
 - [덕트·환기 설치와 교체](https://donghai.co.kr/duct/)
@@ -55,6 +55,8 @@ https://donghai.co.kr/ 에 올라가는 파일입니다.
 - [욕실·화장실 수리](https://donghai.co.kr/bathroom-repair/)
 - [싱크대 수리와 싱크볼 교체](https://donghai.co.kr/sink-repair/)
 - [출장 용접](https://donghai.co.kr/welding/)
+
+[블로그 시공 기록 11건](https://donghai.co.kr/records/) · [시공 문의하기](https://donghai.co.kr/estimate/)
 
 ## 주요 시공 현장
 

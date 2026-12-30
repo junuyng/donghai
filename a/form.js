@@ -5,6 +5,19 @@ const el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.ap
 
 // 분야 쪽이나 현장 쪽에서 오면 공사 종류가 골라져 있다: estimate/#deck
 const o=document.getElementById(location.hash.slice(1));if(o&&o.tagName=='OPTION')o.selected=true;
+const refBox=f.querySelector('.selected-job');
+const linked=new URL(location.href).searchParams.get('case');
+const jobs=JSON.parse(f.dataset.jobs||'{}');
+let selected=Object.prototype.hasOwnProperty.call(jobs,linked)?jobs[linked]:null;
+const clearRef=()=>{selected=null;refBox.hidden=true;refBox.querySelector('strong').textContent='';const u=new URL(location.href);u.searchParams.delete('case');u.hash=at('work').selectedOptions[0].id||'write';history.replaceState(null,'',u)};
+if(selected){
+ const option=document.getElementById(selected[0]);
+ if(option?.tagName==='OPTION')option.selected=true;
+ refBox.hidden=false;refBox.querySelector('strong').textContent=selected[1];
+ refBox.querySelector('button').addEventListener('click',()=>{clearRef();at('work').focus()});
+}
+at('work').addEventListener('change',()=>{if(selected)clearRef()});
+if(selected||o?.tagName==='OPTION')window.addEventListener('load',()=>document.querySelector('#write').scrollIntoView({block:'start',behavior:'instant'}),{once:true});
 
 // 빠진 칸은 브라우저가 알려 준다. 말만 바꾼다
 const num=()=>at('tel').value.replace(/\D/g,'').replace(/^82/,'0'),bad=()=>/^0\d{8,10}$/.test(num())?'':'연락받으실 번호를 확인해 주세요.';
@@ -42,15 +55,16 @@ f.addEventListener('submit',async e=>{
  e.preventDefault();if(go.disabled)return;
  go.disabled=true;go.textContent='보내는 중입니다';say.textContent='';
  try{
-  await busy;const d=new FormData(f);d.delete('photo');pics.forEach((p,i)=>d.append('photo',p,`photo-${i+1}.jpg`));d.append('from',from());
+  await busy;const d=new FormData(f);if(selected)d.set('memo','[참고 현장] '+selected[1]+'\n'+at('memo').value);
+  d.delete('photo');pics.forEach((p,i)=>d.append('photo',p,`photo-${i+1}.jpg`));d.append('from',from());
   const r=await(await fetch(f.action,{method:'POST',body:d,signal:AbortSignal.timeout?.(6e4)})).json();if(!r.ok)throw r;
   const n=at('tel').value,box=el('div',{className:'done',tabIndex:-1},el('p',{},'남겨 주신 ',el('span',{className:'num',textContent:n}),'번으로 연락드리겠습니다. 연락 시간은 오전 8시부터 밤 10시까지입니다.'),el('p',{},'급하시면 ',el('a',{className:'num',href:'tel:01020746138',textContent:TEL}),'로 전화 주세요.'));
   const h=document.querySelector('#write h2');h.textContent='문의가 전달됐습니다';h.nextElementSibling.remove();
   f.replaceChildren(box);box.focus({preventScroll:true});document.getElementById('write').scrollIntoView();
  }catch(x){   // 적은 것은 그대로 두고, 휴대폰이면 적은 내용이 담긴 문자로 이어 준다
-  const t=[at('work').value,at('place').value,at('memo').value].filter(Boolean).join('\n');
+  const t=[selected&&('[참고 현장] '+selected[1]),at('work').value,at('place').value,at('memo').value].filter(Boolean).join('\n');
   say.replaceChildren(x.say||'지금은 보내지 못했습니다.',' 적으신 내용은 그대로 있습니다. ',el('a',{href:'tel:01020746138',textContent:'전화하기'}),' ',el('a',{href:'sms:01020746138?&body='+encodeURIComponent(t),textContent:'문자로 보내기'}));
-  go.disabled=false;go.textContent='견적문의 보내기';say.scrollIntoView({block:'center'});
+  go.disabled=false;go.textContent='문의 보내기';say.scrollIntoView({block:'center'});
  }
 });
 }
