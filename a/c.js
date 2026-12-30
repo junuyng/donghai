@@ -84,7 +84,7 @@ const swap=(L,B,i,was)=>{
 // 시공 과정: 3.6초마다 한 장씩 왼쪽으로. 앞뒤로 한 벌씩 더 붙여 끝없이 이어지고, 끌거나 위쪽 막대를 눌러도 넘어간다
 {
  const box=$('#steps'),flow=$('.flow'),ol=$('ol',flow),own=[...ol.children],n=own.length,B=all('.seg button:not(.pause)',box),btn=$('.pause',box);
- const twin=()=>own.map(l=>{const c=l.cloneNode(true);c.setAttribute('aria-hidden','true');$('img',c).alt='';return c});ol.prepend(...twin());ol.append(...twin());flow.style.setProperty('--n',n);
+ const twin=()=>own.map(l=>{const c=l.cloneNode(true);c.setAttribute('aria-hidden','true');return c});ol.prepend(...twin());ol.append(...twin());flow.style.setProperty('--n',n);
  const L=[...ol.children],mod=j=>(j%n+n)%n,step=()=>L[1].offsetLeft-L[0].offsetLeft;
  let k=0,t=0,hold=false,seen=false,busy=false;
  const still=f=>{flow.classList.add('cut');f();void ol.offsetWidth;flow.classList.remove('cut')};

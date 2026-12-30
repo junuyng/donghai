@@ -753,6 +753,20 @@ a.by-work-link{color:var(--pt);font-weight:500;text-decoration:underline;text-un
  .record-detail .crumb{flex-wrap:wrap}
 }
 
+/* 실제 현장의 작업 범위와 상담 경로 */
+.job-scope{scroll-margin-top:88px;padding-block:clamp(38px,5vw,76px);border-top:1px solid var(--line)}
+.job-scope p{line-height:1.8;margin-bottom:24px;max-width:43em}
+.job-scope .cond a,.also-records a,.record-company a{color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b0b7bf}
+.job-scope .cond dd a{display:block;width:fit-content;margin-top:6px;font-size:.92em;color:var(--pt)}
+.job-scope .cond a:hover,.also-records a:hover,.record-company a:hover{color:var(--pt)}
+.also-records{margin-top:clamp(32px,4vw,62px);border-top:1px solid var(--line);padding:28px 0 0}
+.also-records h3{font-weight:600;font-size:clamp(20px,1.6vw,26px)}
+.also-records ul{display:grid;grid-template-columns:1fr 1fr;gap:0 26px;margin-top:12px}
+.also-records li a{display:block;padding:12px 0;line-height:1.55}
+.record-detail .record-company{margin-top:18px;color:#495765;font-size:16px;line-height:1.75}
+#facts{scroll-margin-top:90px}
+@media(max-width:760px){.also-records ul{grid-template-columns:1fr}.job-scope .cond div{grid-template-columns:1fr;gap:6px}.job-scope .cond dt{font-weight:600}}
+
 @media(max-width:760px){.first .hero{margin-bottom:3000px}}
 
 /* ───── 견적문의: 쓰는 칸(estimate/)과 거기로 가는 단추 ───── */

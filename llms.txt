@@ -22,7 +22,14 @@
 - [회사 소개](https://donghai.co.kr/about/)
 - [출장 지역](https://donghai.co.kr/area/)
 - [견적문의](https://donghai.co.kr/estimate/)
-- [시공 사례 98곳](https://donghai.co.kr/cases/)
+- [사진으로 보는 시공 사례 98건](https://donghai.co.kr/cases/)
+- [공사별 전체 시공 사례 110건](https://donghai.co.kr/cases/#by-work)
+
+## 공사 범위 비교
+
+- [데크 보수](https://donghai.co.kr/deck/#scope) · 판을 바꿀 때와 틀까지 고칠 때
+- [메쉬펜스 시공](https://donghai.co.kr/fence/#scope) · 울타리 설치와 기둥 교체를 가르는 조건
+- [식당 덕트 모터 교체](https://donghai.co.kr/duct-fan/#scope) · 식당 배기가 약할 때 실제로 교체한 부분
 
 ## 계단 난간 설치와 보수
 
