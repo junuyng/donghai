@@ -1,6 +1,6 @@
-@font-face{font-family:Kr;src:url(kr350-614fd335.woff2) format('woff2');font-weight:300 400;font-display:swap}
-@font-face{font-family:Kr;src:url(kr500-9c362b3a.woff2) format('woff2');font-weight:500 600;font-display:swap}
-@font-face{font-family:Kr;src:url(kr700-6e878f21.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Kr;src:url(kr350-8410f4d1.woff2) format('woff2');font-weight:300 400;font-display:swap}
+@font-face{font-family:Kr;src:url(kr500-f46e2250.woff2) format('woff2');font-weight:500 600;font-display:swap}
+@font-face{font-family:Kr;src:url(kr700-d54f192c.woff2) format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:En;src:url(en.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+21-7E,U+2013-2014,U+2018-201D}
 @property --x{syntax:'<percentage>';inherits:true;initial-value:50%}
 /* 바탕은 희게, 글씨는 먹색. 동하이 블로그 틀의 남색(#0d2348)과 주황(#ff7a01)을 사진 톤에 맞춰 누른 것: --dark 남색 판(딱지 · 현장 작업 · 맨 아래) · --pf 주황 칠(딱지 · 단추 · 옆 탭, 글씨는 --pc) · --pt 주황 작은 글씨 · --pl 주황 큰 글씨와 선 · --pt2 남색 위의 주황. 색은 여기 :root에서만 바꾼다
@@ -727,6 +727,31 @@ main>.in[id],#compare,#intro{scroll-margin-top:calc(var(--top) - 20px)}
 }
 
 
+
+.grid .record-card{background:#f0f4f7;border-top:2px solid var(--pt);padding:clamp(14px,2vw,30px);height:100%}
+.grid .record-card small{font-size:14px;color:var(--pt);font-weight:500}
+.grid .record-card p{margin:14px 0;font-size:clamp(15px,1vw,17px);line-height:1.65;color:#4d5766}
+.grid .record-card:hover b{color:var(--pt)}
+/* 사진과 블로그 기록을 공사별로 한 곳에서 찾기 */
+a.by-work-link{color:var(--pt);font-weight:500;text-decoration:underline;text-underline-offset:.24em;display:inline-block}
+.work-index>p{margin:12px 0 26px;color:#4d5766;font-size:clamp(15px,1.1vw,18px)}
+.work-index details{border-top:1px solid #d8dee4}
+.work-index summary{cursor:pointer;padding:20px 0;display:flex;align-items:center;gap:10px;font-weight:500;font-size:clamp(18px,1.5vw,24px)}
+.work-index summary::-webkit-details-marker{display:none}
+.work-index summary>span{color:#4d5766;font-size:16px}
+.work-index summary::after{content:"";width:10px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 7px 5px auto}
+.work-index details[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+.work-index ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4%;padding:0 0 20px;list-style:none}
+.work-index li a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:50px;line-height:1.55;padding:14px 0;border-top:1px solid #e4e9ed}
+.work-index :is(a,summary):hover,.work-index details[open] summary{color:var(--pt)}
+.work-index .intro-area{margin:4px 0 0;color:#526173;font-weight:400;font-size:14px}
+.record-detail .case-cta{margin:28px 0 0}
+.record-detail .lead{max-width:44em}
+@media(max-width:760px){
+ .work-index ul{grid-template-columns:1fr}
+ .archive-link .by-work-link{margin-right:18px}
+ .record-detail .crumb{flex-wrap:wrap}
+}
 
 @media(max-width:760px){.first .hero{margin-bottom:3000px}}
 
