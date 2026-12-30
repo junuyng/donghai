@@ -56,7 +56,7 @@ https://donghai.co.kr/ 에 올라가는 파일입니다.
 - [싱크대 수리와 싱크볼 교체](https://donghai.co.kr/sink-repair/)
 - [출장 용접](https://donghai.co.kr/welding/)
 
-[블로그 시공 기록 11건](https://donghai.co.kr/records/) · [시공 문의하기](https://donghai.co.kr/estimate/)
+[블로그 시공 기록 12건](https://donghai.co.kr/records/) · [시공 문의하기](https://donghai.co.kr/estimate/)
 
 ## 주요 시공 현장
 
