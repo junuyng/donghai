@@ -522,6 +522,10 @@ figcaption{padding-top:11px;font-size:clamp(15.5px,1.04vw,17px);line-height:1.6}
 #area details[open] summary svg{rotate:45deg}
 #area details p{padding-bottom:12px}
 #area details b{margin-right:8px}
+.allw summary{display:inline-flex;align-items:center;gap:8px;min-height:48px;color:var(--ink);font-weight:500;cursor:pointer;list-style:none}
+.allw summary::-webkit-details-marker{display:none}
+.allw summary svg{width:16px;height:16px;transition:rotate .35s var(--ease)}
+.allw[open] summary svg{rotate:45deg}
 @media (max-width:1300px) and (min-width:761px){.cats{justify-content:flex-start}}
 @media (max-width:1000px){.grid{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){
@@ -685,12 +689,11 @@ main>.in[id],#compare,#intro{scroll-margin-top:calc(var(--top) - 20px)}
 
 /* 현장 사진에서 바로 문의 */
 .case-entry{margin-top:clamp(22px,3vw,42px)}
-.case-cta,.selected-job{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(20px,2.7vw,38px);background:#f3f5f7;border-left:3px solid var(--pt)}
+.case-cta,.selected-job{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(20px,2.7vw,38px);background:#f3f5f7}
 .case-cta strong{display:block;color:var(--ink);font-size:clamp(20px,1.7vw,28px);font-weight:700;line-height:1.4}
 .case-cta p,.area-key,.selected-job span,.logrow p+p{font-size:clamp(15px,1vw,17px);line-height:1.7;color:#4d5766}
 .case-cta p,.logrow p+p{margin-top:8px}
-.case-cta .btn{min-height:56px;gap:10px;flex:none;background:var(--ink);color:#fff}
-.case-cta .btn:hover{background:#2e415e}
+.case-cta .btn{min-height:56px;gap:10px;flex:none}
 .case-cta svg,.loglinks svg,.archive-link svg{width:16px;height:16px;flex:none;vertical-align:middle}
 .area-key{margin-top:12px}
 .area-case{display:flex;flex-wrap:wrap;gap:2px 16px}
@@ -822,3 +825,29 @@ a.by-work-link{color:var(--pt);font-weight:500;text-decoration:underline;text-un
 }
 main>.two:last-child{padding-bottom:var(--gap)}
 html:not(.js) .w:has(.pick){display:none}   /* 자바스크립트가 꺼져 있으면 사진의 촬영 위치를 지울 수 없으니 사진 칸을 내지 않는다 */
+/* 눌러서 고르는 말 */
+.state{margin:0;padding:0;border:0}
+.state legend{display:block;padding:0;margin-bottom:11px;color:var(--ink);font-weight:500;line-height:1.5}
+.taps{display:flex;flex-wrap:wrap;gap:8px}
+.state-tap{position:relative;cursor:pointer}
+.state-tap[hidden]{display:none}
+.state-tap input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.state-tap span{display:flex;align-items:center;min-height:48px;padding:8px 16px;border:1px solid #a9b0bb;color:var(--ink);line-height:1.35;transition:background .2s,color .2s,border-color .2s}
+.state-tap input:checked+span{border-color:var(--dark);background:var(--dark);color:#fff}
+.state-tap input:focus-visible+span{outline:3px solid var(--pt);outline-offset:3px}
+.f>textarea{min-height:112px}
+.memo{font-weight:inherit}
+html:not(.js) .state{display:none}
+/* 문의한 뒤 */
+@media (max-width:1120px){.next{margin-top:18px}}
+.next{grid-column:1}
+.next h3{color:var(--ink);font-size:clamp(18px,1.42vw,23px);font-weight:700}
+.next ol{margin-top:16px;border-top:1px solid var(--line);counter-reset:n}
+.next li{display:grid;grid-template-columns:34px 1fr;padding:15px 0;border-bottom:1px solid var(--line);line-height:1.65;counter-increment:n}
+.next li::before{content:"0" counter(n);color:var(--pt);font-family:En,Kr,sans-serif;font-weight:500}
+@media (min-width:1121px){#write{grid-template-rows:auto 1fr}#write form{grid-row:1/3;grid-column:2}}
+.done .btn{margin-top:22px}
+/* 상담 시간 */
+.tl{display:block}
+.hours{display:block;margin-top:4px;color:#4d5766;font-size:clamp(15px,1vw,17px);line-height:1.6}
+@media (max-width:760px){.dock.two2{grid-template-columns:1fr 1fr}}

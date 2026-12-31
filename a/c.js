@@ -148,3 +148,12 @@ far=all('.ba.wide,.four,.flow');mark();
 }
 
 {const go=()=>{for(const e of document.querySelectorAll('.hero [data-later]')){for(const a of ['srcset','src'])if(e.dataset[a]){e[a]=e.dataset[a];e.removeAttribute('data-'+a)}e.removeAttribute('data-later')}};document.readyState=='complete'?go():addEventListener('load',go)}
+
+// 문자를 누르면 무엇을 보고 보내는지와 적을 칸이 미리 들어가 있다. 첫 줄의 [홈페이지]로 홈페이지에서 온 문자를 가려낸다
+{
+const job=document.body.dataset.job,body=encodeURIComponent(['[홈페이지] 문의드립니다.',job,'지역(시·군·구): ','내용: '].filter(Boolean).join('\n'));
+for(const a of document.querySelectorAll('a[href="sms:01020746138"]'))a.href+='?&body='+body;
+// 밤 10시부터 아침 8시까지는 전화 대신 문의를 남기도록 알린다(한국 시각)
+const h=new Date(Date.now()+324e5).getUTCHours();
+if(h>=22||h<8)for(const e of document.querySelectorAll('.hours'))e.textContent='지금은 상담 시간이 아닙니다. 문의를 남겨 주시면 오전 8시부터 연락드립니다.';
+}
